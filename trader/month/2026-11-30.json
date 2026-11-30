@@ -1,10 +1,10 @@
 {
  "date": "2026-11-30",
  "equity_start": 100000.0,
- "equity_end": 98819.85,
- "cash_end": 235416.53,
- "pnl": -1180.15,
- "ret_pct": -1.18,
+ "equity_end": 98348.59,
+ "cash_end": 210301.09,
+ "pnl": -1651.41,
+ "ret_pct": -1.651,
  "closed": [
   {
    "symbol": "NTSK",
@@ -107,6 +107,40 @@
    "pnl": -167.94,
    "costs": 6.22,
    "r": -1.0
+  },
+  {
+   "symbol": "TMUS",
+   "side": -1,
+   "opened": "2026-11-30",
+   "entry_slot": 14,
+   "entry_time": "10:45 AM",
+   "shares": 0,
+   "orig_shares": 149,
+   "entry": 166.77,
+   "stop": 168.55,
+   "stop0": 168.55,
+   "risk": 1.78,
+   "half": false,
+   "days_held": 0,
+   "rv": 3.16,
+   "atr": 4.9104,
+   "sized_by": "position cap",
+   "legs": [
+    {
+     "date": "2026-11-30",
+     "time": "11:20 AM",
+     "slot": 21,
+     "shares": 149,
+     "price": 168.55,
+     "why": "stop"
+    }
+   ],
+   "carried": false,
+   "mfe": 0.09550218903617148,
+   "mae": 1.073029593135528,
+   "pnl": -265.22,
+   "costs": 2.98,
+   "r": -1.0
   }
  ],
  "positions": [
@@ -127,10 +161,10 @@
    "rv": 2.44,
    "atr": 6.8113,
    "sized_by": "position cap",
-   "mfe": 1.599055452166869,
+   "mfe": 1.8632052439563738,
    "mae": 0.1533013109890861,
-   "mark": 225.00999450683594,
-   "unrealized": 168.85,
+   "mark": 225.21499633789062,
+   "unrealized": 157.58,
    "legs_prev": [
     {
      "date": "2026-11-30",
@@ -161,8 +195,8 @@
    "sized_by": "position cap",
    "mfe": 0.09629810474536869,
    "mae": 0.6340757016782425,
-   "mark": 407.8900146484375,
-   "unrealized": -164.09,
+   "mark": 407.301513671875,
+   "unrealized": -128.19,
    "legs_prev": []
   },
   {
@@ -183,9 +217,9 @@
    "atr": 7.8732,
    "sized_by": "position cap",
    "mfe": 0.2500063874000661,
-   "mae": 0.6133749318677392,
-   "mark": 291.5,
-   "unrealized": -68.0,
+   "mae": 0.9127843102743526,
+   "mark": 291.0799865722656,
+   "unrealized": -32.3,
    "legs_prev": []
   },
   {
@@ -206,9 +240,9 @@
    "atr": 3.4798,
    "sized_by": "position cap",
    "mfe": 0.5156254768371671,
-   "mae": 0.5703115463256747,
-   "mark": 97.5199966430664,
-   "unrealized": -30.72,
+   "mae": 0.9843730926513583,
+   "mark": 97.79000091552734,
+   "unrealized": -99.84,
    "legs_prev": []
   },
   {
@@ -228,10 +262,10 @@
    "rv": 2.45,
    "atr": 2.8263,
    "sized_by": "position cap",
-   "mfe": 0.13333914620534956,
-   "mae": 0.47837844122024564,
-   "mark": 149.4499969482422,
-   "unrealized": -68.47,
+   "mfe": 0.16190941220237337,
+   "mae": 0.5285725911458409,
+   "mark": 149.5,
+   "unrealized": -76.82,
    "legs_prev": []
   },
   {
@@ -251,10 +285,10 @@
    "rv": 2.01,
    "atr": 9.1604,
    "sized_by": "position cap",
-   "mfe": 0.1086903447690168,
+   "mfe": 0.12173329228939724,
    "mae": 0.4478308636209289,
-   "mark": 427.2799987792969,
-   "unrealized": -33.64,
+   "mark": 426.489990234375,
+   "unrealized": 12.18,
    "legs_prev": []
   },
   {
@@ -275,32 +309,9 @@
    "atr": 5.0391,
    "sized_by": "position cap",
    "mfe": 0.275510826889346,
-   "mae": 0.14286025689573054,
-   "mark": 89.91500091552734,
-   "unrealized": 20.85,
-   "legs_prev": []
-  },
-  {
-   "symbol": "TMUS",
-   "side": -1,
-   "opened": "2026-11-30",
-   "entry_slot": 14,
-   "entry_time": "10:45 AM",
-   "shares": 149,
-   "orig_shares": 149,
-   "entry": 166.77,
-   "stop": 168.55,
-   "stop0": 168.55,
-   "risk": 1.78,
-   "half": false,
-   "days_held": 0,
-   "rv": 3.16,
-   "atr": 4.9104,
-   "sized_by": "position cap",
-   "mfe": 0.09550218903617148,
-   "mae": 0.17977322353405323,
-   "mark": 166.8000030517578,
-   "unrealized": -4.47,
+   "mae": 0.8265318578603351,
+   "mark": 89.05999755859375,
+   "unrealized": -216.84,
    "legs_prev": []
   }
  ],
@@ -329,15 +340,15 @@
  ],
  "n_opened": 11,
  "stopped_for_day": false,
- "long_value": 24996.37,
- "short_value": 161593.05,
+ "long_value": 24758.68,
+ "short_value": 136711.18,
  "charges": {
   "margin_interest": 0.0,
   "borrow_fee": 0.0,
   "nights": 0
  },
- "gross_end": 186589.42,
- "last_slot": 16,
+ "gross_end": 161469.85,
+ "last_slot": 22,
  "final": false,
  "picks": [
   [
@@ -446,8 +457,8 @@
  "picked_at": "09:36",
  "pick_note": "500 in the pool, 55 checked closely",
  "spy": {
-  "close": 732.030029296875,
-  "equity": 100025.84
+  "close": 732.0599975585938,
+  "equity": 100029.92
  },
  "spy_start": 100000.0
 }
