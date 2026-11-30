@@ -1,10 +1,10 @@
 {
  "date": "2026-11-30",
  "equity_start": 100000.0,
- "equity_end": 97683.2,
+ "equity_end": 97790.31,
  "cash_end": 184684.56,
- "pnl": -2316.8,
- "ret_pct": -2.317,
+ "pnl": -2209.69,
+ "ret_pct": -2.21,
  "closed": [
   {
    "symbol": "NTSK",
@@ -299,8 +299,8 @@
    "sized_by": "position cap",
    "mfe": 1.8632052439563738,
    "mae": 0.1533013109890861,
-   "mark": 226.69000244140625,
-   "unrealized": 76.45,
+   "mark": 226.4600067138672,
+   "unrealized": 89.1,
    "legs_prev": [
     {
      "date": "2026-11-30",
@@ -331,8 +331,8 @@
    "sized_by": "position cap",
    "mfe": 0.6627921170966504,
    "mae": 0.9127843102743526,
-   "mark": 291.25,
-   "unrealized": -46.75,
+   "mark": 291.20001220703125,
+   "unrealized": -42.5,
    "legs_prev": []
   },
   {
@@ -352,10 +352,10 @@
    "rv": 2.59,
    "atr": 3.4798,
    "sized_by": "position cap",
-   "mfe": 0.5156254768371671,
+   "mfe": 0.5937552452087491,
    "mae": 0.9843730926513583,
-   "mark": 97.69499969482422,
-   "unrealized": -75.52,
+   "mark": 97.0199966430664,
+   "unrealized": 97.28,
    "legs_prev": []
   },
   {
@@ -376,9 +376,9 @@
    "atr": 6.5154,
    "sized_by": "position cap",
    "mfe": 0.6238435728360087,
-   "mae": 0.212392081201602,
-   "mark": 272.1675109863281,
-   "unrealized": -4.32,
+   "mae": 0.4646077113868896,
+   "mark": 273.07501220703125,
+   "unrealized": -86.91,
    "legs_prev": []
   }
  ],
@@ -408,14 +408,14 @@
  "n_opened": 12,
  "stopped_for_day": true,
  "long_value": 0,
- "short_value": 87001.36,
+ "short_value": 86894.25,
  "charges": {
   "margin_interest": 0.0,
   "borrow_fee": 0.0,
   "nights": 0
  },
- "gross_end": 87001.36,
- "last_slot": 52,
+ "gross_end": 86894.25,
+ "last_slot": 58,
  "final": false,
  "picks": [
   [
@@ -524,8 +524,8 @@
  "picked_at": "09:36",
  "pick_note": "500 in the pool, 55 checked closely",
  "spy": {
-  "close": 733.6043701171875,
-  "equity": 100239.95
+  "close": 733.0,
+  "equity": 100157.76
  },
  "spy_start": 100000.0
 }
