@@ -1,10 +1,10 @@
 {
  "date": "2026-12-02",
  "equity_start": 95648.3,
- "equity_end": 95004.8,
- "cash_end": 83234.13,
- "pnl": -643.5,
- "ret_pct": -0.673,
+ "equity_end": 95075.91,
+ "cash_end": 55044.85,
+ "pnl": -572.39,
+ "ret_pct": -0.598,
  "closed": [
   {
    "symbol": "MDT",
@@ -192,6 +192,82 @@
    "pnl": -203.94,
    "costs": 3.96,
    "r": -1.0
+  },
+  {
+   "symbol": "GTLB",
+   "side": -1,
+   "opened": "2026-12-02",
+   "entry_slot": 5,
+   "entry_time": "10:00 AM",
+   "shares": 0,
+   "orig_shares": 155,
+   "entry": 53.06,
+   "stop": 53.06,
+   "stop0": 56.14,
+   "risk": 3.08,
+   "half": true,
+   "days_held": 0,
+   "rv": 45.43,
+   "atr": 2.3877,
+   "sized_by": "risk",
+   "legs": [
+    {
+     "date": "2026-12-02",
+     "time": "10:20 AM",
+     "slot": 9,
+     "shares": 77,
+     "price": 49.98,
+     "why": "half at 1R"
+    },
+    {
+     "date": "2026-12-02",
+     "time": "11:00 AM",
+     "slot": 17,
+     "shares": 78,
+     "price": 53.06,
+     "why": "breakeven stop"
+    }
+   ],
+   "carried": false,
+   "mfe": 1.2239934747869325,
+   "mae": 0.055194656570235666,
+   "pnl": 237.16,
+   "costs": 3.1,
+   "r": 0.5
+  },
+  {
+   "symbol": "UBER",
+   "side": -1,
+   "opened": "2026-12-02",
+   "entry_slot": 11,
+   "entry_time": "10:30 AM",
+   "shares": 0,
+   "orig_shares": 361,
+   "entry": 66.08,
+   "stop": 66.61,
+   "stop0": 66.61,
+   "risk": 0.53,
+   "half": false,
+   "days_held": 0,
+   "rv": 5.45,
+   "atr": 2.4414,
+   "sized_by": "position cap",
+   "legs": [
+    {
+     "date": "2026-12-02",
+     "time": "11:10 AM",
+     "slot": 19,
+     "shares": 361,
+     "price": 66.61,
+     "why": "stop"
+    }
+   ],
+   "carried": false,
+   "mfe": 0.3584917176444543,
+   "mae": 1.2077366091170432,
+   "pnl": -191.33,
+   "costs": 7.22,
+   "r": -1.0
   }
  ],
  "positions": [
@@ -214,8 +290,8 @@
    "sized_by": "position cap",
    "mfe": 0.36370007007708866,
    "mae": 0.7231961994131006,
-   "mark": 1419.18505859375,
-   "unrealized": 14.0,
+   "mark": 1419.72998046875,
+   "unrealized": 22.72,
    "legs_prev": []
   },
   {
@@ -237,41 +313,9 @@
    "sized_by": "position cap",
    "mfe": 0.355662271356662,
    "mae": 0.4314186789772695,
-   "mark": 482.197509765625,
-   "unrealized": -74.11,
+   "mark": 485.2300109863281,
+   "unrealized": 74.48,
    "legs_prev": []
-  },
-  {
-   "symbol": "GTLB",
-   "side": -1,
-   "opened": "2026-12-02",
-   "entry_slot": 5,
-   "entry_time": "10:00 AM",
-   "shares": 78,
-   "orig_shares": 155,
-   "entry": 53.06,
-   "stop": 53.06,
-   "stop0": 56.14,
-   "risk": 3.08,
-   "half": true,
-   "days_held": 0,
-   "rv": 45.43,
-   "atr": 2.3877,
-   "sized_by": "risk",
-   "mfe": 1.2239934747869325,
-   "mae": 0.032467482926008796,
-   "mark": 52.689998626708984,
-   "unrealized": 28.86,
-   "legs_prev": [
-    {
-     "date": "2026-12-02",
-     "time": "10:20 AM",
-     "slot": 9,
-     "shares": 77,
-     "price": 49.98,
-     "why": "half at 1R"
-    }
-   ]
   },
   {
    "symbol": "OKTA",
@@ -292,8 +336,8 @@
    "sized_by": "risk",
    "mfe": 0.6316365648065076,
    "mae": 0.28060592370327697,
-   "mark": 206.1300048828125,
-   "unrealized": -27.03,
+   "mark": 204.55999755859375,
+   "unrealized": -107.1,
    "legs_prev": []
   },
   {
@@ -315,8 +359,8 @@
    "sized_by": "risk",
    "mfe": 1.0985058155829603,
    "mae": 0.09865452605334386,
-   "mark": 199.3699951171875,
-   "unrealized": 72.0,
+   "mark": 195.64999389648438,
+   "unrealized": 205.92,
    "legs_prev": [
     {
      "date": "2026-12-02",
@@ -346,32 +390,9 @@
    "atr": 20.0655,
    "sized_by": "risk",
    "mfe": 0.18263399957896623,
-   "mae": 0.5389216988386517,
-   "mark": 283.8450012207031,
-   "unrealized": -197.58,
-   "legs_prev": []
-  },
-  {
-   "symbol": "UBER",
-   "side": -1,
-   "opened": "2026-12-02",
-   "entry_slot": 11,
-   "entry_time": "10:30 AM",
-   "shares": 361,
-   "orig_shares": 361,
-   "entry": 66.08,
-   "stop": 66.61,
-   "stop0": 66.61,
-   "risk": 0.53,
-   "half": false,
-   "days_held": 0,
-   "rv": 5.45,
-   "atr": 2.4414,
-   "sized_by": "position cap",
-   "mfe": 0.3584917176444543,
-   "mae": 0.39622814250442534,
-   "mark": 66.08000183105469,
-   "unrealized": -0.0,
+   "mae": 0.5433691333154014,
+   "mark": 281.42999267578125,
+   "unrealized": -113.05,
    "legs_prev": []
   }
  ],
@@ -428,15 +449,15 @@
  ],
  "n_opened": 11,
  "stopped_for_day": false,
- "long_value": 56847.27,
- "short_value": 45076.6,
+ "long_value": 56924.51,
+ "short_value": 16893.45,
  "charges": {
   "margin_interest": 0.0,
   "borrow_fee": 0.0,
   "nights": 0
  },
- "gross_end": 101923.86,
- "last_slot": 16,
+ "gross_end": 73817.96,
+ "last_slot": 22,
  "final": false,
  "picks": [
   [
@@ -545,8 +566,8 @@
  "picked_at": "09:36",
  "pick_note": "498 in the pool, 54 checked closely",
  "spy": {
-  "close": 737.9848022460938,
-  "equity": 100835.69
+  "close": 738.0999755859375,
+  "equity": 100851.36
  },
  "spy_start": 100999.6
 }
