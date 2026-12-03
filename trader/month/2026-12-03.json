@@ -1,0 +1,248 @@
+{
+ "date": "2026-12-03",
+ "equity_start": 95391.37,
+ "equity_end": 95985.22,
+ "cash_end": 83633.09,
+ "pnl": 593.85,
+ "ret_pct": 0.623,
+ "closed": [
+  {
+   "symbol": "OKTA",
+   "side": 1,
+   "opened": "2026-12-02",
+   "entry_slot": 5,
+   "entry_time": "10:00 AM",
+   "shares": 0,
+   "orig_shares": 51,
+   "entry": 206.66,
+   "stop": 206.66,
+   "stop0": 197.43,
+   "risk": 9.23,
+   "half": true,
+   "days_held": 1,
+   "rv": 7.42,
+   "atr": 14.9711,
+   "sized_by": "risk",
+   "mfe": 3.784940543954835,
+   "mae": 0.28060592370327697,
+   "mark": 211.0,
+   "legs": [
+    {
+     "date": "2026-12-02",
+     "time": "1:05 PM",
+     "slot": 42,
+     "shares": 25,
+     "price": 215.89,
+     "why": "half at 1R"
+    },
+    {
+     "date": "2026-12-03",
+     "time": "9:35 AM",
+     "slot": 0,
+     "shares": 26,
+     "price": 234.35,
+     "why": "target 3R"
+    }
+   ],
+   "carried": true,
+   "pnl": 950.69,
+   "costs": 1.02,
+   "r": 2.02
+  }
+ ],
+ "positions": [
+  {
+   "symbol": "MSTR",
+   "side": -1,
+   "opened": "2026-12-03",
+   "entry_slot": 3,
+   "entry_time": "9:50 AM",
+   "shares": 262,
+   "orig_shares": 262,
+   "entry": 70.64,
+   "stop": 72.46,
+   "stop0": 72.46,
+   "risk": 1.82,
+   "half": false,
+   "days_held": 0,
+   "rv": 9.44,
+   "atr": 7.8013,
+   "sized_by": "risk",
+   "mfe": 0.08791024344308067,
+   "mae": 0.5686829954713252,
+   "mark": 71.31999969482422,
+   "unrealized": -178.16,
+   "legs_prev": []
+  },
+  {
+   "symbol": "NTSK",
+   "side": 1,
+   "opened": "2026-12-03",
+   "entry_slot": 3,
+   "entry_time": "9:50 AM",
+   "shares": 195,
+   "orig_shares": 195,
+   "entry": 36.04,
+   "stop": 33.6,
+   "stop0": 33.6,
+   "risk": 2.44,
+   "half": false,
+   "days_held": 0,
+   "rv": 8.87,
+   "atr": 2.165,
+   "sized_by": "risk",
+   "mfe": 0.37295113235223526,
+   "mae": 0.01639344262295047,
+   "mark": 36.915000915527344,
+   "unrealized": 170.63,
+   "legs_prev": []
+  },
+  {
+   "symbol": "IBM",
+   "side": 1,
+   "opened": "2026-12-03",
+   "entry_slot": 4,
+   "entry_time": "9:55 AM",
+   "shares": 89,
+   "orig_shares": 89,
+   "entry": 267.86,
+   "stop": 264.26,
+   "stop0": 264.26,
+   "risk": 3.6,
+   "half": false,
+   "days_held": 0,
+   "rv": 8.32,
+   "atr": 7.2087,
+   "sized_by": "position cap",
+   "mfe": 0.0,
+   "mae": 0.0,
+   "mark": 267.86,
+   "unrealized": 0.0,
+   "legs_prev": []
+  }
+ ],
+ "skipped": [],
+ "n_opened": 3,
+ "stopped_for_day": false,
+ "long_value": 31037.97,
+ "short_value": 18685.84,
+ "charges": {
+  "margin_interest": 0.0,
+  "borrow_fee": 0.0,
+  "nights": 0
+ },
+ "gross_end": 49723.81,
+ "last_slot": 4,
+ "final": false,
+ "picks": [
+  [
+   "VSXY",
+   42.37,
+   6.5982
+  ],
+  [
+   "BOX",
+   26.32,
+   1.7385
+  ],
+  [
+   "LSCC",
+   20.52,
+   10.2918
+  ],
+  [
+   "DXCM",
+   15.12,
+   2.7301
+  ],
+  [
+   "SNOW",
+   10.42,
+   17.0773
+  ],
+  [
+   "DG",
+   9.71,
+   4.183
+  ],
+  [
+   "MSTR",
+   9.44,
+   7.8013
+  ],
+  [
+   "NTSK",
+   8.87,
+   2.165
+  ],
+  [
+   "CRM",
+   8.63,
+   8.2362
+  ],
+  [
+   "IBM",
+   8.32,
+   7.2087
+  ],
+  [
+   "COIN",
+   6.49,
+   7.4154
+  ],
+  [
+   "MCD",
+   6.3,
+   6.3253
+  ],
+  [
+   "CVS",
+   6.0,
+   2.8582
+  ],
+  [
+   "IONQ",
+   5.91,
+   2.7391
+  ],
+  [
+   "CRCL",
+   5.87,
+   4.3057
+  ],
+  [
+   "NET",
+   5.34,
+   22.4108
+  ],
+  [
+   "WMB",
+   5.12,
+   1.9871
+  ],
+  [
+   "BB",
+   4.97,
+   0.6474
+  ],
+  [
+   "GEN",
+   4.97,
+   1.1379
+  ],
+  [
+   "NOW",
+   4.8,
+   4.3051
+  ]
+ ],
+ "gate": 0,
+ "started": "09:31",
+ "picked_at": "09:36",
+ "pick_note": "496 in the pool, 54 checked closely",
+ "spy": {
+  "close": 735.3250122070312,
+  "equity": 100473.96
+ },
+ "spy_start": 101039.04
+}
