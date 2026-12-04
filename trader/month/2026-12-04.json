@@ -1,10 +1,10 @@
 {
  "date": "2026-12-04",
  "equity_start": 96512.74,
- "equity_end": 95741.16,
- "cash_end": 56073.74,
- "pnl": -771.58,
- "ret_pct": -0.799,
+ "equity_end": 96047.35,
+ "cash_end": 64432.68,
+ "pnl": -465.39,
+ "ret_pct": -0.482,
  "closed": [
   {
    "symbol": "MCD",
@@ -343,8 +343,8 @@
    "sized_by": "risk",
    "mfe": 0.3656374221331202,
    "mae": 0.4931702466788291,
-   "mark": 76.69999694824219,
-   "unrealized": 16.96,
+   "mark": 76.37000274658203,
+   "unrealized": -53.0,
    "legs_prev": []
   },
   {
@@ -366,8 +366,8 @@
    "sized_by": "risk",
    "mfe": 0.23008176467303362,
    "mae": 0.22464261402314578,
-   "mark": 269.95001220703125,
-   "unrealized": -43.2,
+   "mark": 270.2950134277344,
+   "unrealized": -32.16,
    "legs_prev": []
   },
   {
@@ -412,8 +412,8 @@
    "sized_by": "position cap",
    "mfe": 0.9384624774639423,
    "mae": 0.8974358974358975,
-   "mark": 180.66000366210938,
-   "unrealized": -110.88,
+   "mark": 180.69000244140625,
+   "unrealized": -106.92,
    "legs_prev": []
   },
   {
@@ -422,22 +422,31 @@
    "opened": "2026-12-04",
    "entry_slot": 12,
    "entry_time": "10:35 AM",
-   "shares": 244,
+   "shares": 122,
    "orig_shares": 244,
    "entry": 98.81,
-   "stop": 100.69,
+   "stop": 98.81,
    "stop0": 100.69,
    "risk": 1.88,
-   "half": false,
+   "half": true,
    "days_held": 0,
    "rv": 2.59,
    "atr": 7.5802,
    "sized_by": "position cap",
-   "mfe": 0.8297872340425545,
+   "mfe": 1.1010649660800378,
    "mae": 0.7180870543134962,
-   "mark": 97.55729675292969,
-   "unrealized": 305.66,
-   "legs_prev": []
+   "mark": 97.16999816894531,
+   "unrealized": 200.08,
+   "legs_prev": [
+    {
+     "date": "2026-12-04",
+     "time": "1:10 PM",
+     "slot": 43,
+     "shares": 122,
+     "price": 96.93,
+     "why": "half at 1R"
+    }
+   ]
   },
   {
    "symbol": "NRG",
@@ -456,10 +465,10 @@
    "rv": 17.36,
    "atr": 5.0549,
    "sized_by": "position cap",
-   "mfe": 0.27722893138923493,
-   "mae": 0.08415509214495444,
-   "mark": 99.94999694824219,
-   "unrealized": 2.41,
+   "mfe": 0.3217815739093463,
+   "mae": 0.4703006555538344,
+   "mark": 100.03500366210938,
+   "unrealized": 22.9,
    "legs_prev": []
   },
   {
@@ -479,25 +488,56 @@
    "rv": 3.77,
    "atr": 2.2393,
    "sized_by": "risk",
-   "mfe": 0.0,
-   "mae": 0.2641511353306813,
-   "mark": 42.31999969482422,
-   "unrealized": -127.26,
+   "mfe": 0.5283030383991733,
+   "mae": 0.3584917176444588,
+   "mark": 43.220001220703125,
+   "unrealized": 145.44,
+   "legs_prev": []
+  },
+  {
+   "symbol": "MDB",
+   "side": -1,
+   "opened": "2026-12-04",
+   "entry_slot": 41,
+   "entry_time": "1:00 PM",
+   "shares": 78,
+   "orig_shares": 78,
+   "entry": 258.8,
+   "stop": 264.95,
+   "stop0": 264.95,
+   "risk": 6.15,
+   "half": false,
+   "days_held": 0,
+   "rv": 2.35,
+   "atr": 23.4136,
+   "sized_by": "risk",
+   "mfe": 0.1999988090701238,
+   "mae": 0.1495936944232705,
+   "mark": 259.489990234375,
+   "unrealized": -53.82,
    "legs_prev": []
   }
  ],
- "skipped": [],
- "n_opened": 11,
+ "skipped": [
+  {
+   "symbol": "GWRE",
+   "side": "short",
+   "time": "1:10 PM",
+   "price": 140.65,
+   "reason": "already 8 positions open"
+  }
+ ],
+ "n_opened": 12,
  "stopped_for_day": false,
- "long_value": 85656.83,
- "short_value": 45989.41,
+ "long_value": 85895.06,
+ "short_value": 54280.39,
  "charges": {
   "margin_interest": 0.0,
   "borrow_fee": 0.0,
   "nights": 0
  },
- "gross_end": 131646.24,
- "last_slot": 40,
+ "gross_end": 140175.45,
+ "last_slot": 46,
  "final": false,
  "picks": [
   [
@@ -606,8 +646,8 @@
  "picked_at": "09:36",
  "pick_note": "496 in the pool, 54 checked closely",
  "spy": {
-  "close": 729.6199951171875,
-  "equity": 99698.08
+  "close": 729.0230102539062,
+  "equity": 99616.89
  },
  "spy_start": 100874.48
 }
