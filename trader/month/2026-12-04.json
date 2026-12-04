@@ -1,10 +1,10 @@
 {
  "date": "2026-12-04",
  "equity_start": 96512.74,
- "equity_end": 96287.16,
- "cash_end": 64432.68,
- "pnl": -225.58,
- "ret_pct": -0.234,
+ "equity_end": 96094.63,
+ "cash_end": 76545.48,
+ "pnl": -418.11,
+ "ret_pct": -0.433,
  "closed": [
   {
    "symbol": "MCD",
@@ -343,8 +343,8 @@
    "sized_by": "risk",
    "mfe": 0.3656374221331202,
    "mae": 0.4931702466788291,
-   "mark": 76.12000274658203,
-   "unrealized": -106.0,
+   "mark": 75.7750015258789,
+   "unrealized": -179.14,
    "legs_prev": []
   },
   {
@@ -366,8 +366,8 @@
    "sized_by": "risk",
    "mfe": 0.23008176467303362,
    "mae": 0.22464261402314578,
-   "mark": 270.5899963378906,
-   "unrealized": -22.72,
+   "mark": 272.760009765625,
+   "unrealized": 46.72,
    "legs_prev": []
   },
   {
@@ -389,8 +389,8 @@
    "sized_by": "risk",
    "mfe": 0.2276194547847134,
    "mae": 0.8338411878200855,
-   "mark": 298.7349853515625,
-   "unrealized": 77.75,
+   "mark": 300.79998779296875,
+   "unrealized": -73.0,
    "legs_prev": []
   },
   {
@@ -412,8 +412,8 @@
    "sized_by": "position cap",
    "mfe": 0.9384624774639423,
    "mae": 0.8974358974358975,
-   "mark": 181.64999389648438,
-   "unrealized": 19.8,
+   "mark": 180.9199981689453,
+   "unrealized": -76.56,
    "legs_prev": []
   },
   {
@@ -435,8 +435,8 @@
    "sized_by": "position cap",
    "mfe": 1.1010649660800378,
    "mae": 0.7180870543134962,
-   "mark": 98.12750244140625,
-   "unrealized": 83.26,
+   "mark": 98.2699966430664,
+   "unrealized": 65.88,
    "legs_prev": [
     {
      "date": "2026-12-04",
@@ -454,22 +454,31 @@
    "opened": "2026-12-04",
    "entry_slot": 38,
    "entry_time": "12:45 PM",
-   "shares": 241,
+   "shares": 121,
    "orig_shares": 241,
    "entry": 99.94,
-   "stop": 98.93,
+   "stop": 99.94,
    "stop0": 98.93,
    "risk": 1.01,
-   "half": false,
+   "half": true,
    "days_held": 0,
    "rv": 17.36,
    "atr": 5.0549,
    "sized_by": "position cap",
-   "mfe": 0.6138589689047053,
+   "mfe": 1.0396018453163698,
    "mae": 0.4703006555538344,
-   "mark": 100.37999725341797,
-   "unrealized": 106.04,
-   "legs_prev": []
+   "mark": 100.06999969482422,
+   "unrealized": 15.73,
+   "legs_prev": [
+    {
+     "date": "2026-12-04",
+     "time": "2:35 PM",
+     "slot": 60,
+     "shares": 120,
+     "price": 100.95,
+     "why": "half at 1R"
+    }
+   ]
   },
   {
    "symbol": "IOT",
@@ -489,9 +498,9 @@
    "atr": 2.2393,
    "sized_by": "risk",
    "mfe": 0.5283030383991733,
-   "mae": 0.3584917176444588,
-   "mark": 42.55500030517578,
-   "unrealized": -56.05,
+   "mae": 0.5157244220469746,
+   "mark": 42.29999923706055,
+   "unrealized": -133.32,
    "legs_prev": []
   },
   {
@@ -511,10 +520,10 @@
    "rv": 2.35,
    "atr": 23.4136,
    "sized_by": "risk",
-   "mfe": 0.1999988090701238,
+   "mfe": 0.300811023246953,
    "mae": 0.2813006145198152,
-   "mark": 259.30999755859375,
-   "unrealized": -39.78,
+   "mark": 257.7300109863281,
+   "unrealized": 83.46,
    "legs_prev": []
   }
  ],
@@ -539,19 +548,26 @@
    "time": "1:55 PM",
    "price": 32.1,
    "reason": "already 8 positions open"
+  },
+  {
+   "symbol": "FTNT",
+   "side": "long",
+   "time": "2:30 PM",
+   "price": 177.0,
+   "reason": "already 8 positions open"
   }
  ],
  "n_opened": 12,
  "stopped_for_day": false,
- "long_value": 85859.86,
- "short_value": 54005.39,
+ "long_value": 73599.43,
+ "short_value": 54050.28,
  "charges": {
   "margin_interest": 0.0,
   "borrow_fee": 0.0,
   "nights": 0
  },
- "gross_end": 139865.25,
- "last_slot": 58,
+ "gross_end": 127649.71,
+ "last_slot": 64,
  "final": false,
  "picks": [
   [
@@ -660,8 +676,8 @@
  "picked_at": "09:36",
  "pick_note": "496 in the pool, 54 checked closely",
  "spy": {
-  "close": 729.1799926757812,
-  "equity": 99638.24
+  "close": 729.1599731445312,
+  "equity": 99635.52
  },
  "spy_start": 100874.48
 }
