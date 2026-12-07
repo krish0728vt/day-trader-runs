@@ -1,10 +1,10 @@
 {
  "date": "2026-12-07",
  "equity_start": 96297.75,
- "equity_end": 96059.04,
+ "equity_end": 96138.18,
  "cash_end": 130585.95,
- "pnl": -238.71,
- "ret_pct": -0.248,
+ "pnl": -159.57,
+ "ret_pct": -0.166,
  "closed": [
   {
    "symbol": "ORCL",
@@ -214,8 +214,8 @@
    "sized_by": "risk",
    "mfe": 1.6927711762577649,
    "mae": 0.30120555464043747,
-   "mark": 63.16999816894531,
-   "unrealized": 188.5,
+   "mark": 63.06999969482422,
+   "unrealized": 203.0,
    "legs_prev": [
     {
      "date": "2026-12-07",
@@ -244,10 +244,10 @@
    "rv": 3.19,
    "atr": 5.1227,
    "sized_by": "risk",
-   "mfe": 0.3573650263707138,
+   "mfe": 0.4693146853670755,
    "mae": 0.7003252050076142,
-   "mark": 51.69129943847656,
-   "unrealized": 43.47,
+   "mark": 52.48500061035156,
+   "unrealized": 180.79,
    "legs_prev": []
   },
   {
@@ -269,8 +269,8 @@
    "sized_by": "risk",
    "mfe": 0.6578937329744028,
    "mae": 0.7821042914139607,
-   "mark": 10.600000381469727,
-   "unrealized": -63.35,
+   "mark": 10.479999542236328,
+   "unrealized": -215.39,
    "legs_prev": []
   },
   {
@@ -292,8 +292,8 @@
    "sized_by": "position cap",
    "mfe": 0.593551537298382,
    "mae": 0.22257710118448093,
-   "mark": 353.69000244140625,
-   "unrealized": 42.88,
+   "mark": 353.25250244140625,
+   "unrealized": 72.19,
    "legs_prev": []
   },
   {
@@ -313,10 +313,10 @@
    "rv": 2.08,
    "atr": 0.602,
    "sized_by": "position cap",
-   "mfe": 0.27722252739800346,
+   "mfe": 0.5000008477105035,
    "mae": 0.1666704813639323,
-   "mark": 28.725000381469727,
-   "unrealized": 20.92,
+   "mark": 28.665199279785156,
+   "unrealized": 70.98,
    "legs_prev": []
   }
  ],
@@ -352,15 +352,15 @@
  ],
  "n_opened": 9,
  "stopped_for_day": false,
- "long_value": 22372.8,
- "short_value": 56899.71,
+ "long_value": 22358.06,
+ "short_value": 56805.84,
  "charges": {
   "margin_interest": 0.0,
   "borrow_fee": 0.0,
   "nights": 0
  },
- "gross_end": 79272.5,
- "last_slot": 46,
+ "gross_end": 79163.9,
+ "last_slot": 52,
  "final": false,
  "picks": [
   [
@@ -469,8 +469,8 @@
  "picked_at": "09:36",
  "pick_note": "497 in the pool, 54 checked closely",
  "spy": {
-  "close": 721.1199951171875,
-  "equity": 98542.08
+  "close": 720.280029296875,
+  "equity": 98427.84
  },
  "spy_start": 99524.34
 }
