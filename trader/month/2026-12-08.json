@@ -1,0 +1,273 @@
+{
+ "date": "2026-12-08",
+ "equity_start": 95015.18,
+ "equity_end": 94943.46,
+ "cash_end": 108122.65,
+ "pnl": -71.72,
+ "ret_pct": -0.075,
+ "closed": [],
+ "positions": [
+  {
+   "symbol": "SAIL",
+   "side": 1,
+   "opened": "2026-12-08",
+   "entry_slot": 3,
+   "entry_time": "9:50 AM",
+   "shares": 392,
+   "orig_shares": 392,
+   "entry": 26.48,
+   "stop": 25.27,
+   "stop0": 25.27,
+   "risk": 1.21,
+   "half": false,
+   "days_held": 0,
+   "rv": 7.58,
+   "atr": 1.8943,
+   "sized_by": "risk",
+   "mfe": 0.08099100412416028,
+   "mae": 0.38834759420599857,
+   "mark": 26.306699752807617,
+   "unrealized": -67.93,
+   "legs_prev": []
+  },
+  {
+   "symbol": "LEN",
+   "side": -1,
+   "opened": "2026-12-08",
+   "entry_slot": 3,
+   "entry_time": "9:50 AM",
+   "shares": 312,
+   "orig_shares": 312,
+   "entry": 75.97,
+   "stop": 77.0,
+   "stop0": 77.0,
+   "risk": 1.03,
+   "half": false,
+   "days_held": 0,
+   "rv": 2.61,
+   "atr": 3.1324,
+   "sized_by": "position cap",
+   "mfe": 0.16504558081765666,
+   "mae": 0.34951634082979477,
+   "mark": 75.9000015258789,
+   "unrealized": 21.84,
+   "legs_prev": []
+  },
+  {
+   "symbol": "TEVA",
+   "side": -1,
+   "opened": "2026-12-08",
+   "entry_slot": 3,
+   "entry_time": "9:50 AM",
+   "shares": 612,
+   "orig_shares": 612,
+   "entry": 38.76,
+   "stop": 39.09,
+   "stop0": 39.09,
+   "risk": 0.33,
+   "half": false,
+   "days_held": 0,
+   "rv": 2.0,
+   "atr": 1.6082,
+   "sized_by": "position cap",
+   "mfe": 0.0,
+   "mae": 0.5454503839666254,
+   "mark": 38.790000915527344,
+   "unrealized": -18.36,
+   "legs_prev": []
+  },
+  {
+   "symbol": "AKAM",
+   "side": 1,
+   "opened": "2026-12-08",
+   "entry_slot": 3,
+   "entry_time": "9:50 AM",
+   "shares": 212,
+   "orig_shares": 212,
+   "entry": 111.99,
+   "stop": 110.25,
+   "stop0": 110.25,
+   "risk": 1.74,
+   "half": false,
+   "days_held": 0,
+   "rv": 1.56,
+   "atr": 5.5282,
+   "sized_by": "position cap",
+   "mfe": 0.3477018509788104,
+   "mae": 0.10919364841504735,
+   "mark": 112.08209991455078,
+   "unrealized": 19.53,
+   "legs_prev": []
+  },
+  {
+   "symbol": "T",
+   "side": 1,
+   "opened": "2026-12-08",
+   "entry_slot": 4,
+   "entry_time": "9:55 AM",
+   "shares": 1069,
+   "orig_shares": 1069,
+   "entry": 22.2,
+   "stop": 21.97,
+   "stop0": 21.97,
+   "risk": 0.23,
+   "half": false,
+   "days_held": 0,
+   "rv": 3.84,
+   "atr": 0.5641,
+   "sized_by": "position cap",
+   "mfe": 0.0,
+   "mae": 0.0,
+   "mark": 22.2,
+   "unrealized": 0.0,
+   "legs_prev": []
+  },
+  {
+   "symbol": "ABBV",
+   "side": -1,
+   "opened": "2026-12-08",
+   "entry_slot": 4,
+   "entry_time": "9:55 AM",
+   "shares": 82,
+   "orig_shares": 82,
+   "entry": 287.37,
+   "stop": 288.58,
+   "stop0": 288.58,
+   "risk": 1.21,
+   "half": false,
+   "days_held": 0,
+   "rv": 2.17,
+   "atr": 6.7368,
+   "sized_by": "position cap",
+   "mfe": 0.0,
+   "mae": 0.0,
+   "mark": 287.37,
+   "unrealized": -0.0,
+   "legs_prev": []
+  }
+ ],
+ "skipped": [],
+ "n_opened": 6,
+ "stopped_for_day": false,
+ "long_value": 57805.43,
+ "short_value": 70984.62,
+ "charges": {
+  "margin_interest": 0.0,
+  "borrow_fee": 0.0,
+  "nights": 0
+ },
+ "gross_end": 128790.05,
+ "last_slot": 4,
+ "final": false,
+ "picks": [
+  [
+   "OLLI",
+   20.92,
+   4.1994
+  ],
+  [
+   "CI",
+   8.71,
+   7.7541
+  ],
+  [
+   "SAIL",
+   7.58,
+   1.8943
+  ],
+  [
+   "CHTR",
+   4.92,
+   7.4341
+  ],
+  [
+   "BAC",
+   4.37,
+   1.1623
+  ],
+  [
+   "T",
+   3.84,
+   0.5641
+  ],
+  [
+   "SUNB",
+   3.76,
+   3.2129
+  ],
+  [
+   "CMCSA",
+   3.7,
+   0.7049
+  ],
+  [
+   "DASH",
+   3.65,
+   7.6393
+  ],
+  [
+   "KEY",
+   3.19,
+   0.5253
+  ],
+  [
+   "LEN",
+   2.61,
+   3.1324
+  ],
+  [
+   "ABBV",
+   2.17,
+   6.7368
+  ],
+  [
+   "TEVA",
+   2.0,
+   1.6082
+  ],
+  [
+   "GS",
+   1.91,
+   31.2913
+  ],
+  [
+   "PBR",
+   1.71,
+   0.5625
+  ],
+  [
+   "META",
+   1.66,
+   26.6495
+  ],
+  [
+   "JNJ",
+   1.61,
+   6.2279
+  ],
+  [
+   "AKAM",
+   1.56,
+   5.5282
+  ],
+  [
+   "LULU",
+   1.5,
+   4.9243
+  ],
+  [
+   "TSLA",
+   1.49,
+   22.8319
+  ]
+ ],
+ "gate": 0,
+ "started": "09:31",
+ "picked_at": "09:36",
+ "pick_note": "499 in the pool, 53 checked closely",
+ "spy": {
+  "close": 725.4000854492188,
+  "equity": 99124.17
+ },
+ "spy_start": 98447.56
+}
