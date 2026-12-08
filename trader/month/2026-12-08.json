@@ -1,10 +1,10 @@
 {
  "date": "2026-12-08",
  "equity_start": 95015.18,
- "equity_end": 93681.65,
- "cash_end": 113036.33,
- "pnl": -1333.53,
- "ret_pct": -1.403,
+ "equity_end": 93837.37,
+ "cash_end": 89044.32,
+ "pnl": -1177.81,
+ "ret_pct": -1.24,
  "closed": [
   {
    "symbol": "SAIL",
@@ -217,6 +217,40 @@
    "pnl": 74.4,
    "costs": 4.9,
    "r": 0.48
+  },
+  {
+   "symbol": "PBR",
+   "side": -1,
+   "opened": "2026-12-08",
+   "entry_slot": 7,
+   "entry_time": "10:10 AM",
+   "shares": 0,
+   "orig_shares": 1471,
+   "entry": 16.14,
+   "stop": 16.3,
+   "stop0": 16.3,
+   "risk": 0.16,
+   "half": false,
+   "days_held": 0,
+   "rv": 1.71,
+   "atr": 0.5625,
+   "sized_by": "position cap",
+   "legs": [
+    {
+     "date": "2026-12-08",
+     "time": "12:10 PM",
+     "slot": 31,
+     "shares": 1471,
+     "price": 16.3,
+     "why": "stop"
+    }
+   ],
+   "carried": false,
+   "mfe": 0.9375014305114782,
+   "mae": 1.062496662139889,
+   "pnl": -235.36,
+   "costs": 29.42,
+   "r": -1.0
   }
  ],
  "positions": [
@@ -239,8 +273,8 @@
    "sized_by": "position cap",
    "mfe": 1.4782648501188889,
    "mae": 0.43478095013162055,
-   "mark": 22.424999237060547,
-   "unrealized": 120.37,
+   "mark": 22.420000076293945,
+   "unrealized": 117.7,
    "legs_prev": [
     {
      "date": "2026-12-08",
@@ -270,9 +304,9 @@
    "atr": 0.7049,
    "sized_by": "position cap",
    "mfe": 0.039214040718827704,
-   "mae": 0.6862740610160069,
-   "mark": 26.80430030822754,
-   "unrealized": -267.79,
+   "mae": 0.7843155206418494,
+   "mark": 26.7450008392334,
+   "unrealized": -319.74,
    "legs_prev": []
   },
   {
@@ -292,33 +326,10 @@
    "rv": 20.92,
    "atr": 4.1994,
    "sized_by": "risk",
-   "mfe": 0.5185182576845173,
+   "mfe": 0.5603125591223734,
    "mae": 0.2849004587896191,
-   "mark": 92.59500122070312,
-   "unrealized": 27.68,
-   "legs_prev": []
-  },
-  {
-   "symbol": "PBR",
-   "side": -1,
-   "opened": "2026-12-08",
-   "entry_slot": 7,
-   "entry_time": "10:10 AM",
-   "shares": 1471,
-   "orig_shares": 1471,
-   "entry": 16.14,
-   "stop": 16.3,
-   "stop0": 16.3,
-   "risk": 0.16,
-   "half": false,
-   "days_held": 0,
-   "rv": 1.71,
-   "atr": 0.5625,
-   "sized_by": "position cap",
-   "mfe": 0.9375014305114782,
-   "mae": 0.8750042915344203,
-   "mark": 16.280000686645508,
-   "unrealized": -205.94,
+   "mark": 94.02010345458984,
+   "unrealized": 220.06,
    "legs_prev": []
   },
   {
@@ -340,8 +351,8 @@
    "sized_by": "risk",
    "mfe": 0.9014881233300418,
    "mae": 0.2462819606398118,
-   "mark": 179.4949951171875,
-   "unrealized": 219.56,
+   "mark": 180.89999389648438,
+   "unrealized": 343.2,
    "legs_prev": []
   },
   {
@@ -363,8 +374,8 @@
    "sized_by": "position cap",
    "mfe": 1.0000029533140222,
    "mae": 0.06451908234626008,
-   "mark": 46.165000915527344,
-   "unrealized": 26.98,
+   "mark": 46.244998931884766,
+   "unrealized": 6.43,
    "legs_prev": [
     {
      "date": "2026-12-08",
@@ -395,8 +406,8 @@
    "sized_by": "position cap",
    "mfe": 0.7173936263374722,
    "mae": 0.10869565217390686,
-   "mark": 19.03499984741211,
-   "unrealized": 80.8,
+   "mark": 19.030099868774414,
+   "unrealized": 86.89,
    "legs_prev": []
   },
   {
@@ -417,9 +428,9 @@
    "atr": 7.7541,
    "sized_by": "position cap",
    "mfe": 0.0,
-   "mae": 0.6831024599746848,
-   "mark": 268.81500244140625,
-   "unrealized": -46.2,
+   "mae": 0.704228360887977,
+   "mark": 269.3500061035156,
+   "unrealized": -93.28,
    "legs_prev": []
   }
  ],
@@ -441,15 +452,15 @@
  ],
  "n_opened": 14,
  "stopped_for_day": false,
- "long_value": 63773.83,
- "short_value": 83128.51,
+ "long_value": 64035.23,
+ "short_value": 59242.18,
  "charges": {
   "margin_interest": 0.0,
   "borrow_fee": 0.0,
   "nights": 0
  },
- "gross_end": 146902.34,
- "last_slot": 28,
+ "gross_end": 123277.41,
+ "last_slot": 34,
  "final": false,
  "picks": [
   [
@@ -558,8 +569,8 @@
  "picked_at": "09:36",
  "pick_note": "499 in the pool, 53 checked closely",
  "spy": {
-  "close": 722.030029296875,
-  "equity": 98665.84
+  "close": 722.260009765625,
+  "equity": 98697.12
  },
  "spy_start": 98447.56
 }
