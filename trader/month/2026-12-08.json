@@ -1,10 +1,10 @@
 {
  "date": "2026-12-08",
  "equity_start": 95015.18,
- "equity_end": 94356.54,
+ "equity_end": 93681.65,
  "cash_end": 113036.33,
- "pnl": -658.64,
- "ret_pct": -0.693,
+ "pnl": -1333.53,
+ "ret_pct": -1.403,
  "closed": [
   {
    "symbol": "SAIL",
@@ -239,8 +239,8 @@
    "sized_by": "position cap",
    "mfe": 1.4782648501188889,
    "mae": 0.43478095013162055,
-   "mark": 22.47319984436035,
-   "unrealized": 146.16,
+   "mark": 22.424999237060547,
+   "unrealized": 120.37,
    "legs_prev": [
     {
      "date": "2026-12-08",
@@ -270,9 +270,9 @@
    "atr": 0.7049,
    "sized_by": "position cap",
    "mfe": 0.039214040718827704,
-   "mae": 0.6372552011527256,
-   "mark": 27.075000762939453,
-   "unrealized": -30.66,
+   "mae": 0.6862740610160069,
+   "mark": 26.80430030822754,
+   "unrealized": -267.79,
    "legs_prev": []
   },
   {
@@ -294,8 +294,8 @@
    "sized_by": "risk",
    "mfe": 0.5185182576845173,
    "mae": 0.2849004587896191,
-   "mark": 93.98999786376953,
-   "unrealized": 216.0,
+   "mark": 92.59500122070312,
+   "unrealized": 27.68,
    "legs_prev": []
   },
   {
@@ -316,9 +316,9 @@
    "atr": 0.5625,
    "sized_by": "position cap",
    "mfe": 0.9375014305114782,
-   "mae": 0.4693708419799769,
-   "mark": 16.200000762939453,
-   "unrealized": -88.26,
+   "mae": 0.8750042915344203,
+   "mark": 16.280000686645508,
+   "unrealized": -205.94,
    "legs_prev": []
   },
   {
@@ -338,10 +338,10 @@
    "rv": 4.92,
    "atr": 7.4341,
    "sized_by": "risk",
-   "mfe": 0.7249059287145678,
+   "mfe": 0.9014881233300418,
    "mae": 0.2462819606398118,
-   "mark": 180.8699951171875,
-   "unrealized": 340.56,
+   "mark": 179.4949951171875,
+   "unrealized": 219.56,
    "legs_prev": []
   },
   {
@@ -363,8 +363,8 @@
    "sized_by": "position cap",
    "mfe": 1.0000029533140222,
    "mae": 0.06451908234626008,
-   "mark": 46.154998779296875,
-   "unrealized": 29.56,
+   "mark": 46.165000915527344,
+   "unrealized": 26.98,
    "legs_prev": [
     {
      "date": "2026-12-08",
@@ -417,9 +417,9 @@
    "atr": 7.7541,
    "sized_by": "position cap",
    "mfe": 0.0,
-   "mae": 0.6795778946137693,
-   "mark": 269.0150146484375,
-   "unrealized": -63.8,
+   "mae": 0.6831024599746848,
+   "mark": 268.81500244140625,
+   "unrealized": -46.2,
    "legs_prev": []
   }
  ],
@@ -441,15 +441,15 @@
  ],
  "n_opened": 14,
  "stopped_for_day": false,
- "long_value": 64346.07,
- "short_value": 83025.86,
+ "long_value": 63773.83,
+ "short_value": 83128.51,
  "charges": {
   "margin_interest": 0.0,
   "borrow_fee": 0.0,
   "nights": 0
  },
- "gross_end": 147371.93,
- "last_slot": 22,
+ "gross_end": 146902.34,
+ "last_slot": 28,
  "final": false,
  "picks": [
   [
@@ -558,8 +558,8 @@
  "picked_at": "09:36",
  "pick_note": "499 in the pool, 53 checked closely",
  "spy": {
-  "close": 720.2999877929688,
-  "equity": 98430.56
+  "close": 722.030029296875,
+  "equity": 98665.84
  },
  "spy_start": 98447.56
 }
