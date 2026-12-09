@@ -1,10 +1,10 @@
 {
  "date": "2026-12-09",
  "equity_start": 94362.02,
- "equity_end": 92922.34,
- "cash_end": 76442.12,
- "pnl": -1439.68,
- "ret_pct": -1.526,
+ "equity_end": 93033.14,
+ "cash_end": 53022.29,
+ "pnl": -1328.88,
+ "ret_pct": -1.408,
  "closed": [
   {
    "symbol": "TSLA",
@@ -150,6 +150,48 @@
    "pnl": -166.0,
    "costs": 4.0,
    "r": -1.0
+  },
+  {
+   "symbol": "SAIL",
+   "side": -1,
+   "opened": "2026-12-09",
+   "entry_slot": 10,
+   "entry_time": "10:25 AM",
+   "shares": 0,
+   "orig_shares": 974,
+   "entry": 24.2,
+   "stop": 24.2,
+   "stop0": 24.53,
+   "risk": 0.33,
+   "half": true,
+   "days_held": 0,
+   "rv": 11.53,
+   "atr": 2.0728,
+   "sized_by": "position cap",
+   "legs": [
+    {
+     "date": "2026-12-09",
+     "time": "10:30 AM",
+     "slot": 11,
+     "shares": 487,
+     "price": 23.87,
+     "why": "half at 1R"
+    },
+    {
+     "date": "2026-12-09",
+     "time": "10:35 AM",
+     "slot": 12,
+     "shares": 487,
+     "price": 24.2,
+     "why": "breakeven stop"
+    }
+   ],
+   "carried": false,
+   "mfe": 1.33333263975201,
+   "mae": 0.045455007842094955,
+   "pnl": 160.71,
+   "costs": 19.48,
+   "r": 0.5
   }
  ],
  "positions": [
@@ -172,8 +214,8 @@
    "sized_by": "position cap",
    "mfe": 3.130435114321504,
    "mae": 0.43478095013162055,
-   "mark": 22.415000915527344,
-   "unrealized": 115.03,
+   "mark": 22.434999465942383,
+   "unrealized": 125.72,
    "legs_prev": [
     {
      "date": "2026-12-08",
@@ -202,10 +244,10 @@
    "rv": 2.35,
    "atr": 1.0929,
    "sized_by": "position cap",
-   "mfe": 0.3582091829669988,
+   "mfe": 0.49253776891907436,
    "mae": 0.25373088779734354,
-   "mark": 40.03499984741211,
-   "unrealized": 109.33,
+   "mark": 39.994998931884766,
+   "unrealized": 85.69,
    "legs_prev": []
   },
   {
@@ -227,8 +269,8 @@
    "sized_by": "position cap",
    "mfe": 1.256408952240255,
    "mae": 0.21367756118121942,
-   "mark": 69.95999908447266,
-   "unrealized": 55.77,
+   "mark": 70.31999969482422,
+   "unrealized": 116.61,
    "legs_prev": [
     {
      "date": "2026-12-09",
@@ -258,9 +300,9 @@
    "atr": 0.6455,
    "sized_by": "risk",
    "mfe": 0.18367401434450575,
-   "mae": 0.6734689985002806,
-   "mark": 11.67590045928955,
-   "unrealized": -294.28,
+   "mae": 0.7142862592424681,
+   "mark": 11.668999671936035,
+   "unrealized": -287.64,
    "legs_prev": []
   },
   {
@@ -281,9 +323,9 @@
    "atr": 14.8614,
    "sized_by": "risk",
    "mfe": 0.3145161290322547,
-   "mae": 0.5873644428868481,
-   "mark": 308.9849853515625,
-   "unrealized": -245.38,
+   "mae": 0.946237215431791,
+   "mark": 311.9049987792969,
+   "unrealized": -429.34,
    "legs_prev": []
   },
   {
@@ -303,33 +345,10 @@
    "rv": 2.19,
    "atr": 24.9773,
    "sized_by": "position cap",
-   "mfe": 0.03240938539858744,
+   "mfe": 0.05555894639757471,
    "mae": 0.6516223483615399,
-   "mark": 342.2550048828125,
-   "unrealized": -111.86,
-   "legs_prev": []
-  },
-  {
-   "symbol": "SAIL",
-   "side": -1,
-   "opened": "2026-12-09",
-   "entry_slot": 10,
-   "entry_time": "10:25 AM",
-   "shares": 974,
-   "orig_shares": 974,
-   "entry": 24.2,
-   "stop": 24.53,
-   "stop0": 24.53,
-   "risk": 0.33,
-   "half": false,
-   "days_held": 0,
-   "rv": 11.53,
-   "atr": 2.0728,
-   "sized_by": "position cap",
-   "mfe": 0.0,
-   "mae": 0.0,
-   "mark": 24.2,
-   "unrealized": -0.0,
+   "mark": 343.5675048828125,
+   "unrealized": -22.61,
    "legs_prev": []
   }
  ],
@@ -372,15 +391,15 @@
  ],
  "n_opened": 9,
  "stopped_for_day": false,
- "long_value": 70749.29,
- "short_value": 54269.07,
+ "long_value": 70886.44,
+ "short_value": 30875.59,
  "charges": {
   "margin_interest": 0.0,
   "borrow_fee": 0.0,
   "nights": 0
  },
- "gross_end": 125018.36,
- "last_slot": 10,
+ "gross_end": 101762.03,
+ "last_slot": 16,
  "final": false,
  "picks": [
   [
@@ -489,8 +508,8 @@
  "picked_at": "09:36",
  "pick_note": "499 in the pool, 53 checked closely",
  "spy": {
-  "close": 725.4400024414062,
-  "equity": 99129.6
+  "close": 725.6599731445312,
+  "equity": 99159.52
  },
  "spy_start": 99027.6
 }
