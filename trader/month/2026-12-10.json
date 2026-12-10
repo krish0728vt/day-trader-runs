@@ -1,10 +1,10 @@
 {
  "date": "2026-12-10",
  "equity_start": 93210.23,
- "equity_end": 93421.12,
- "cash_end": 158304.89,
- "pnl": 210.89,
- "ret_pct": 0.226,
+ "equity_end": 94214.63,
+ "cash_end": 148626.49,
+ "pnl": 1004.4,
+ "ret_pct": 1.078,
  "closed": [
   {
    "symbol": "CMG",
@@ -417,8 +417,8 @@
    "sized_by": "position cap",
    "mfe": 1.7474035771247767,
    "mae": 0.6574343777032943,
-   "mark": 539.8099975585938,
-   "unrealized": 123.06,
+   "mark": 537.989990234375,
+   "unrealized": 161.28,
    "legs_prev": [
     {
      "date": "2026-12-10",
@@ -447,10 +447,10 @@
    "rv": 7.37,
    "atr": 23.0503,
    "sized_by": "risk",
-   "mfe": 0.7997810117146776,
+   "mfe": 0.8151511787995316,
    "mae": 0.1501557764842927,
-   "mark": 234.0449981689453,
-   "unrealized": 319.92,
+   "mark": 233.2008056640625,
+   "unrealized": 360.44,
    "legs_prev": []
   },
   {
@@ -470,10 +470,10 @@
    "rv": 1.54,
    "atr": 11.6142,
    "sized_by": "position cap",
-   "mfe": 1.3247103642278133,
+   "mfe": 1.5290114887745283,
    "mae": 0.12286439446459277,
-   "mark": 273.7300109863281,
-   "unrealized": 140.28,
+   "mark": 272.7171936035156,
+   "unrealized": 182.82,
    "legs_prev": [
     {
      "date": "2026-12-10",
@@ -491,22 +491,31 @@
    "opened": "2026-12-10",
    "entry_slot": 12,
    "entry_time": "10:35 AM",
-   "shares": 369,
+   "shares": 185,
    "orig_shares": 369,
    "entry": 53.85,
-   "stop": 55.11,
+   "stop": 53.85,
    "stop0": 55.11,
    "risk": 1.26,
-   "half": false,
+   "half": true,
    "days_held": 0,
    "rv": 1.88,
    "atr": 3.0005,
    "sized_by": "risk",
-   "mfe": 0.9682531205434659,
+   "mfe": 1.0714285714285725,
    "mae": 0.39682418581039075,
-   "mark": 52.755001068115234,
-   "unrealized": 404.05,
-   "legs_prev": []
+   "mark": 52.869998931884766,
+   "unrealized": 181.3,
+   "legs_prev": [
+    {
+     "date": "2026-12-10",
+     "time": "12:40 PM",
+     "slot": 37,
+     "shares": 184,
+     "price": 52.59,
+     "why": "half at 1R"
+    }
+   ]
   },
   {
    "symbol": "UL",
@@ -525,10 +534,10 @@
    "rv": 2.04,
    "atr": 1.1975,
    "sized_by": "position cap",
-   "mfe": 0.3378419618348664,
+   "mfe": 0.6216141984269272,
    "mae": 0.35136042414486335,
-   "mark": 65.4749984741211,
-   "unrealized": 44.38,
+   "mark": 65.38500213623047,
+   "unrealized": 76.32,
    "legs_prev": []
   },
   {
@@ -548,10 +557,10 @@
    "rv": 1.96,
    "atr": 2.0853,
    "sized_by": "position cap",
-   "mfe": 2.0447738419717862,
+   "mfe": 4.402985530113111,
    "mae": 0.0001487162575746248,
-   "mark": 36.2599983215332,
-   "unrealized": 255.84,
+   "mark": 38.189998626708984,
+   "unrealized": 888.88,
    "legs_prev": [
     {
      "date": "2026-12-10",
@@ -582,15 +591,15 @@
  ],
  "n_opened": 14,
  "stopped_for_day": false,
- "long_value": 11893.28,
- "short_value": 76777.05,
+ "long_value": 12526.32,
+ "short_value": 66938.18,
  "charges": {
   "margin_interest": 0.0,
   "borrow_fee": 0.0,
   "nights": 0
  },
- "gross_end": 88670.33,
- "last_slot": 34,
+ "gross_end": 79464.5,
+ "last_slot": 40,
  "final": false,
  "picks": [
   [
@@ -699,8 +708,8 @@
  "picked_at": "09:36",
  "pick_note": "498 in the pool, 53 checked closely",
  "spy": {
-  "close": 709.739990234375,
-  "equity": 96994.4
+  "close": 708.3400268554688,
+  "equity": 96804.0
  },
  "spy_start": 98745.4
 }
