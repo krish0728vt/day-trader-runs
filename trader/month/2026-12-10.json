@@ -1,10 +1,10 @@
 {
  "date": "2026-12-10",
  "equity_start": 93210.23,
- "equity_end": 95227.64,
- "cash_end": 173895.19,
- "pnl": 2017.41,
- "ret_pct": 2.164,
+ "equity_end": 95479.71,
+ "cash_end": 162347.71,
+ "pnl": 2269.48,
+ "ret_pct": 2.435,
  "closed": [
   {
    "symbol": "CMG",
@@ -417,8 +417,8 @@
    "sized_by": "position cap",
    "mfe": 2.5121065027573457,
    "mae": 0.6574343777032943,
-   "mark": 534.0900268554688,
-   "unrealized": 243.18,
+   "mark": 532.4500122070312,
+   "unrealized": 277.62,
    "legs_prev": [
     {
      "date": "2026-12-10",
@@ -447,10 +447,10 @@
    "rv": 7.37,
    "atr": 23.0503,
    "sized_by": "risk",
-   "mfe": 1.1720540958599461,
+   "mfe": 1.3149107295604154,
    "mae": 0.1501557764842927,
-   "mark": 230.99009704589844,
-   "unrealized": 233.28,
+   "mark": 228.3350067138672,
+   "unrealized": 297.0,
    "legs_prev": [
     {
      "date": "2026-12-10",
@@ -479,10 +479,10 @@
    "rv": 1.54,
    "atr": 11.6142,
    "sized_by": "position cap",
-   "mfe": 1.9010238907849806,
+   "mfe": 2.19965870307167,
    "mae": 0.12286439446459277,
-   "mark": 271.8817138671875,
-   "unrealized": 217.91,
+   "mark": 270.625,
+   "unrealized": 270.69,
    "legs_prev": [
     {
      "date": "2026-12-10",
@@ -511,10 +511,10 @@
    "rv": 1.88,
    "atr": 3.0005,
    "sized_by": "risk",
-   "mfe": 1.0714285714285725,
+   "mfe": 1.1428572639586445,
    "mae": 0.39682418581039075,
-   "mark": 52.89500045776367,
-   "unrealized": 176.67,
+   "mark": 52.45500183105469,
+   "unrealized": 258.07,
    "legs_prev": [
     {
      "date": "2026-12-10",
@@ -532,22 +532,31 @@
    "opened": "2026-12-10",
    "entry_slot": 23,
    "entry_time": "11:30 AM",
-   "shares": 355,
+   "shares": 178,
    "orig_shares": 355,
    "entry": 65.6,
-   "stop": 65.97,
+   "stop": 65.6,
    "stop0": 65.97,
    "risk": 0.37,
-   "half": false,
+   "half": true,
    "days_held": 0,
    "rv": 2.04,
    "atr": 1.1975,
    "sized_by": "position cap",
-   "mfe": 0.8919009646853732,
+   "mfe": 1.0270237278293766,
    "mae": 0.35136042414486335,
-   "mark": 65.27989959716797,
-   "unrealized": 113.64,
-   "legs_prev": []
+   "mark": 65.31500244140625,
+   "unrealized": 50.73,
+   "legs_prev": [
+    {
+     "date": "2026-12-10",
+     "time": "3:15 PM",
+     "slot": 68,
+     "shares": 177,
+     "price": 65.23,
+     "why": "half at 1R"
+    }
+   ]
   },
   {
    "symbol": "VKTX",
@@ -568,8 +577,8 @@
    "sized_by": "position cap",
    "mfe": 8.731346016499538,
    "mae": 0.0001487162575746248,
-   "mark": 40.29090118408203,
-   "unrealized": 1577.98,
+   "mark": 40.01499938964844,
+   "unrealized": 1487.48,
    "legs_prev": [
     {
      "date": "2026-12-10",
@@ -600,8 +609,8 @@
    "sized_by": "risk",
    "mfe": 0.5909085707230992,
    "mae": 0.2159085707231011,
-   "mark": 15.574999809265137,
-   "unrealized": 206.51,
+   "mark": 15.555000305175781,
+   "unrealized": 227.68,
    "legs_prev": []
   },
   {
@@ -623,8 +632,8 @@
    "sized_by": "risk",
    "mfe": 0.31359488503974786,
    "mae": 0.4122817725466009,
-   "mark": 139.7100067138672,
-   "unrealized": -123.42,
+   "mark": 138.84500122070312,
+   "unrealized": -35.19,
    "legs_prev": []
   }
  ],
@@ -646,15 +655,15 @@
  ],
  "n_opened": 16,
  "stopped_for_day": false,
- "long_value": 13215.42,
- "short_value": 91882.97,
+ "long_value": 13124.92,
+ "short_value": 79992.92,
  "charges": {
   "margin_interest": 0.0,
   "borrow_fee": 0.0,
   "nights": 0
  },
- "gross_end": 105098.39,
- "last_slot": 64,
+ "gross_end": 93117.84,
+ "last_slot": 70,
  "final": false,
  "picks": [
   [
@@ -763,8 +772,8 @@
  "picked_at": "09:36",
  "pick_note": "498 in the pool, 53 checked closely",
  "spy": {
-  "close": 706.02001953125,
-  "equity": 96488.48
+  "close": 704.2999877929688,
+  "equity": 96254.56
  },
  "spy_start": 98745.4
 }
