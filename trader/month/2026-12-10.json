@@ -1,10 +1,10 @@
 {
  "date": "2026-12-10",
  "equity_start": 93210.23,
- "equity_end": 92692.3,
- "cash_end": 123397.79,
- "pnl": -517.93,
- "ret_pct": -0.556,
+ "equity_end": 93042.6,
+ "cash_end": 158304.89,
+ "pnl": -167.63,
+ "ret_pct": -0.18,
  "closed": [
   {
    "symbol": "CMG",
@@ -361,6 +361,40 @@
    "pnl": 151.8,
    "costs": 1.84,
    "r": 0.5
+  },
+  {
+   "symbol": "TMUS",
+   "side": 1,
+   "opened": "2026-12-10",
+   "entry_slot": 14,
+   "entry_time": "10:45 AM",
+   "shares": 0,
+   "orig_shares": 143,
+   "entry": 162.73,
+   "stop": 161.2,
+   "stop0": 161.2,
+   "risk": 1.53,
+   "half": false,
+   "days_held": 0,
+   "rv": 2.43,
+   "atr": 4.8213,
+   "sized_by": "position cap",
+   "legs": [
+    {
+     "date": "2026-12-10",
+     "time": "11:40 AM",
+     "slot": 25,
+     "shares": 143,
+     "price": 161.2,
+     "why": "stop"
+    }
+   ],
+   "carried": false,
+   "mfe": 0.34640163845486777,
+   "mae": 1.1294723211550177,
+   "pnl": -218.79,
+   "costs": 2.86,
+   "r": -1.0
   }
  ],
  "positions": [
@@ -383,8 +417,8 @@
    "sized_by": "position cap",
    "mfe": 1.7474035771247767,
    "mae": 0.6574343777032943,
-   "mark": 541.5999755859375,
-   "unrealized": 85.47,
+   "mark": 541.8931274414062,
+   "unrealized": 79.31,
    "legs_prev": [
     {
      "date": "2026-12-10",
@@ -415,8 +449,8 @@
    "sized_by": "risk",
    "mfe": 0.7997810117146776,
    "mae": 0.1501557764842927,
-   "mark": 236.34500122070312,
-   "unrealized": 209.52,
+   "mark": 236.4600067138672,
+   "unrealized": 204.0,
    "legs_prev": []
   },
   {
@@ -436,10 +470,10 @@
    "rv": 1.54,
    "atr": 11.6142,
    "sized_by": "position cap",
-   "mfe": 1.020336580764716,
+   "mfe": 1.1877145604468833,
    "mae": 0.12286439446459277,
-   "mark": 274.94000244140625,
-   "unrealized": 89.46,
+   "mark": 274.31988525390625,
+   "unrealized": 115.5,
    "legs_prev": [
     {
      "date": "2026-12-10",
@@ -468,34 +502,66 @@
    "rv": 1.88,
    "atr": 3.0005,
    "sized_by": "risk",
-   "mfe": 0.7777786254882824,
+   "mfe": 0.9126978071909113,
    "mae": 0.39682418581039075,
-   "mark": 52.948299407958984,
-   "unrealized": 332.73,
+   "mark": 53.13999938964844,
+   "unrealized": 261.99,
    "legs_prev": []
   },
   {
-   "symbol": "TMUS",
-   "side": 1,
+   "symbol": "UL",
+   "side": -1,
    "opened": "2026-12-10",
-   "entry_slot": 14,
-   "entry_time": "10:45 AM",
-   "shares": 143,
-   "orig_shares": 143,
-   "entry": 162.73,
-   "stop": 161.2,
-   "stop0": 161.2,
-   "risk": 1.53,
+   "entry_slot": 23,
+   "entry_time": "11:30 AM",
+   "shares": 355,
+   "orig_shares": 355,
+   "entry": 65.6,
+   "stop": 65.97,
+   "stop0": 65.97,
+   "risk": 0.37,
    "half": false,
    "days_held": 0,
-   "rv": 2.43,
-   "atr": 4.8213,
+   "rv": 2.04,
+   "atr": 1.1975,
    "sized_by": "position cap",
-   "mfe": 0.34640163845486777,
-   "mae": 0.8888920802696011,
-   "mark": 161.52499389648438,
-   "unrealized": -172.32,
+   "mfe": 0.21593660921662317,
+   "mae": 0.22972313133447483,
+   "mark": 65.63999938964844,
+   "unrealized": -14.2,
    "legs_prev": []
+  },
+  {
+   "symbol": "VKTX",
+   "side": 1,
+   "opened": "2026-12-10",
+   "entry_slot": 24,
+   "entry_time": "11:35 AM",
+   "shares": 328,
+   "orig_shares": 656,
+   "entry": 35.48,
+   "stop": 35.48,
+   "stop0": 34.81,
+   "risk": 0.67,
+   "half": true,
+   "days_held": 0,
+   "rv": 1.96,
+   "atr": 2.0853,
+   "sized_by": "position cap",
+   "mfe": 1.3032820972044123,
+   "mae": 0.0001487162575746248,
+   "mark": 36.279998779296875,
+   "unrealized": 262.4,
+   "legs_prev": [
+    {
+     "date": "2026-12-10",
+     "time": "11:55 AM",
+     "slot": 28,
+     "shares": 328,
+     "price": 36.15,
+     "why": "half at 1R"
+    }
+   ]
   }
  ],
  "skipped": [
@@ -514,17 +580,17 @@
    "reason": "already 8 positions open"
   }
  ],
- "n_opened": 12,
+ "n_opened": 14,
  "stopped_for_day": false,
- "long_value": 23098.07,
- "short_value": 53803.56,
+ "long_value": 11899.84,
+ "short_value": 77162.13,
  "charges": {
   "margin_interest": 0.0,
   "borrow_fee": 0.0,
   "nights": 0
  },
- "gross_end": 76901.64,
- "last_slot": 22,
+ "gross_end": 89061.97,
+ "last_slot": 28,
  "final": false,
  "picks": [
   [
@@ -633,8 +699,8 @@
  "picked_at": "09:36",
  "pick_note": "498 in the pool, 53 checked closely",
  "spy": {
-  "close": 711.6500244140625,
-  "equity": 97254.16
+  "close": 711.1599731445312,
+  "equity": 97187.52
  },
  "spy_start": 98745.4
 }
