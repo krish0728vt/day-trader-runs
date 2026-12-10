@@ -1,0 +1,314 @@
+{
+ "date": "2026-12-10",
+ "equity_start": 93210.23,
+ "equity_end": 92826.9,
+ "cash_end": 103864.62,
+ "pnl": -383.33,
+ "ret_pct": -0.411,
+ "closed": [
+  {
+   "symbol": "CMG",
+   "side": 1,
+   "opened": "2026-12-09",
+   "entry_slot": 3,
+   "entry_time": "9:50 AM",
+   "shares": 0,
+   "orig_shares": 591,
+   "entry": 39.85,
+   "stop": 39.85,
+   "stop0": 39.18,
+   "risk": 0.67,
+   "half": true,
+   "days_held": 1,
+   "rv": 2.35,
+   "atr": 1.0929,
+   "sized_by": "position cap",
+   "mfe": 1.4104450282765837,
+   "mae": 0.25373088779734354,
+   "mark": 40.755001068115234,
+   "legs": [
+    {
+     "date": "2026-12-09",
+     "time": "12:00 PM",
+     "slot": 29,
+     "shares": 295,
+     "price": 40.52,
+     "why": "half at 1R"
+    },
+    {
+     "date": "2026-12-10",
+     "time": "9:40 AM",
+     "slot": 1,
+     "shares": 296,
+     "price": 39.85,
+     "why": "breakeven stop"
+    }
+   ],
+   "carried": true,
+   "pnl": 197.65,
+   "costs": 11.82,
+   "r": 0.5
+  },
+  {
+   "symbol": "RIVN",
+   "side": -1,
+   "opened": "2026-12-09",
+   "entry_slot": 3,
+   "entry_time": "9:50 AM",
+   "shares": 0,
+   "orig_shares": 962,
+   "entry": 11.37,
+   "stop": 11.37,
+   "stop0": 11.86,
+   "risk": 0.49,
+   "half": true,
+   "days_held": 1,
+   "rv": 1.91,
+   "atr": 0.6455,
+   "sized_by": "risk",
+   "mfe": 1.183673547238718,
+   "mae": 0.8469384641063473,
+   "mark": 10.9350004196167,
+   "legs": [
+    {
+     "date": "2026-12-09",
+     "time": "3:35 PM",
+     "slot": 72,
+     "shares": 481,
+     "price": 10.88,
+     "why": "half at 1R"
+    },
+    {
+     "date": "2026-12-10",
+     "time": "9:50 AM",
+     "slot": 3,
+     "shares": 481,
+     "price": 11.37,
+     "why": "breakeven stop"
+    }
+   ],
+   "carried": true,
+   "pnl": 235.69,
+   "costs": 19.24,
+   "r": 0.5
+  }
+ ],
+ "positions": [
+  {
+   "symbol": "AVGO",
+   "side": 1,
+   "opened": "2026-12-10",
+   "entry_slot": 3,
+   "entry_time": "9:50 AM",
+   "shares": 46,
+   "orig_shares": 46,
+   "entry": 342.55,
+   "stop": 332.63,
+   "stop0": 332.63,
+   "risk": 9.92,
+   "half": false,
+   "days_held": 0,
+   "rv": 2.98,
+   "atr": 20.1271,
+   "sized_by": "risk",
+   "mfe": 0.3175415531281491,
+   "mae": 0.05544354838709792,
+   "mark": 343.1700134277344,
+   "unrealized": 28.52,
+   "legs_prev": []
+  },
+  {
+   "symbol": "PL",
+   "side": 1,
+   "opened": "2026-12-10",
+   "entry_slot": 3,
+   "entry_time": "9:50 AM",
+   "shares": 1259,
+   "orig_shares": 1259,
+   "entry": 12.51,
+   "stop": 12.14,
+   "stop0": 12.14,
+   "risk": 0.37,
+   "half": false,
+   "days_held": 0,
+   "rv": 2.98,
+   "atr": 0.9625,
+   "sized_by": "risk",
+   "mfe": 0.7837842992834149,
+   "mae": 0.0,
+   "mark": 12.649999618530273,
+   "unrealized": 176.26,
+   "legs_prev": []
+  },
+  {
+   "symbol": "CAT",
+   "side": -1,
+   "opened": "2026-12-10",
+   "entry_slot": 3,
+   "entry_time": "9:50 AM",
+   "shares": 42,
+   "orig_shares": 42,
+   "entry": 545.67,
+   "stop": 551.45,
+   "stop0": 551.45,
+   "risk": 5.78,
+   "half": false,
+   "days_held": 0,
+   "rv": 1.74,
+   "atr": 25.8719,
+   "sized_by": "position cap",
+   "mfe": 0.07266435986158461,
+   "mae": 0.6297362436472821,
+   "mark": 547.7949829101562,
+   "unrealized": -89.25,
+   "legs_prev": []
+  },
+  {
+   "symbol": "AXON",
+   "side": -1,
+   "opened": "2026-12-10",
+   "entry_slot": 4,
+   "entry_time": "9:55 AM",
+   "shares": 50,
+   "orig_shares": 50,
+   "entry": 394.85,
+   "stop": 404.1,
+   "stop0": 404.1,
+   "risk": 9.25,
+   "half": false,
+   "days_held": 0,
+   "rv": 2.43,
+   "atr": 22.3512,
+   "sized_by": "risk",
+   "mfe": 0.0,
+   "mae": 0.0,
+   "mark": 394.85,
+   "unrealized": -0.0,
+   "legs_prev": []
+  }
+ ],
+ "skipped": [],
+ "n_opened": 4,
+ "stopped_for_day": false,
+ "long_value": 31712.17,
+ "short_value": 42749.89,
+ "charges": {
+  "margin_interest": 0.0,
+  "borrow_fee": 0.0,
+  "nights": 0
+ },
+ "gross_end": 74462.06,
+ "last_slot": 4,
+ "final": false,
+ "picks": [
+  [
+   "SRE",
+   21.3,
+   1.4493
+  ],
+  [
+   "ADBE",
+   12.74,
+   9.2064
+  ],
+  [
+   "CIEN",
+   7.37,
+   23.0503
+  ],
+  [
+   "NAVN",
+   4.87,
+   1.8287
+  ],
+  [
+   "JCI",
+   3.62,
+   5.2454
+  ],
+  [
+   "FIG",
+   3.0,
+   1.1109
+  ],
+  [
+   "AVGO",
+   2.98,
+   20.1271
+  ],
+  [
+   "PL",
+   2.98,
+   0.9625
+  ],
+  [
+   "AXON",
+   2.43,
+   22.3512
+  ],
+  [
+   "TMUS",
+   2.43,
+   4.8213
+  ],
+  [
+   "RIVN",
+   2.36,
+   0.7127
+  ],
+  [
+   "AVAV",
+   2.22,
+   9.6412
+  ],
+  [
+   "UL",
+   2.04,
+   1.1975
+  ],
+  [
+   "VKTX",
+   1.96,
+   2.0853
+  ],
+  [
+   "U",
+   1.88,
+   3.0005
+  ],
+  [
+   "CAT",
+   1.74,
+   25.8719
+  ],
+  [
+   "WPM",
+   1.62,
+   6.0321
+  ],
+  [
+   "GOOGL",
+   1.54,
+   11.6142
+  ],
+  [
+   "NXPI",
+   1.54,
+   16.0003
+  ],
+  [
+   "CHWY",
+   1.51,
+   1.2317
+  ]
+ ],
+ "gate": 0,
+ "started": "09:31",
+ "picked_at": "09:36",
+ "pick_note": "498 in the pool, 53 checked closely",
+ "spy": {
+  "close": 722.4600219726562,
+  "equity": 98724.32
+ },
+ "spy_start": 98745.4
+}
