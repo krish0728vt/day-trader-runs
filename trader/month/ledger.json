@@ -5984,6 +5984,664 @@
     "equity": 96223.28
    },
    "spy_start": 98745.4
+  },
+  {
+   "date": "2026-12-11",
+   "equity_start": 95140.73,
+   "equity_end": 93329.11,
+   "cash_end": 102677.29,
+   "pnl": -1811.62,
+   "ret_pct": -1.904,
+   "closed": [
+    {
+     "symbol": "VKTX",
+     "side": 1,
+     "opened": "2026-12-10",
+     "entry_slot": 24,
+     "entry_time": "11:35 AM",
+     "shares": 0,
+     "orig_shares": 656,
+     "entry": 35.48,
+     "stop": 35.48,
+     "stop0": 34.81,
+     "risk": 0.67,
+     "half": true,
+     "days_held": 1,
+     "rv": 1.96,
+     "atr": 2.0853,
+     "sized_by": "position cap",
+     "mfe": 8.731346016499538,
+     "mae": 0.0001487162575746248,
+     "mark": 39.70000076293945,
+     "legs": [
+      {
+       "date": "2026-12-10",
+       "time": "11:55 AM",
+       "slot": 28,
+       "shares": 328,
+       "price": 36.15,
+       "why": "half at 1R"
+      },
+      {
+       "date": "2026-12-11",
+       "time": "9:35 AM",
+       "slot": 0,
+       "shares": 328,
+       "price": 37.49,
+       "why": "target 3R"
+      }
+     ],
+     "carried": true,
+     "pnl": 879.04,
+     "costs": 13.12,
+     "r": 2.0
+    },
+    {
+     "symbol": "GOOGL",
+     "side": -1,
+     "opened": "2026-12-10",
+     "entry_slot": 10,
+     "entry_time": "10:25 AM",
+     "shares": 0,
+     "orig_shares": 84,
+     "entry": 277.07,
+     "stop": 277.07,
+     "stop0": 280.0,
+     "risk": 2.93,
+     "half": true,
+     "days_held": 1,
+     "rv": 1.54,
+     "atr": 11.6142,
+     "sized_by": "position cap",
+     "mfe": 3.539244980535407,
+     "mae": 0.12286439446459277,
+     "mark": 271.9800109863281,
+     "legs": [
+      {
+       "date": "2026-12-10",
+       "time": "11:05 AM",
+       "slot": 18,
+       "shares": 42,
+       "price": 274.14,
+       "why": "half at 1R"
+      },
+      {
+       "date": "2026-12-11",
+       "time": "9:35 AM",
+       "slot": 0,
+       "shares": 42,
+       "price": 268.28,
+       "why": "target 3R"
+      }
+     ],
+     "carried": true,
+     "pnl": 492.24,
+     "costs": 1.68,
+     "r": 2.0
+    },
+    {
+     "symbol": "CAT",
+     "side": -1,
+     "opened": "2026-12-10",
+     "entry_slot": 3,
+     "entry_time": "9:50 AM",
+     "shares": 0,
+     "orig_shares": 42,
+     "entry": 545.67,
+     "stop": 545.67,
+     "stop0": 551.45,
+     "risk": 5.78,
+     "half": true,
+     "days_held": 1,
+     "rv": 1.74,
+     "atr": 25.8719,
+     "sized_by": "position cap",
+     "mfe": 3.057093425605529,
+     "mae": 0.6574343777032943,
+     "mark": 529.75,
+     "legs": [
+      {
+       "date": "2026-12-10",
+       "time": "10:05 AM",
+       "slot": 6,
+       "shares": 21,
+       "price": 539.89,
+       "why": "half at 1R"
+      },
+      {
+       "date": "2026-12-11",
+       "time": "10:00 AM",
+       "slot": 5,
+       "shares": 21,
+       "price": 528.33,
+       "why": "target 3R"
+      }
+     ],
+     "carried": true,
+     "pnl": 485.52,
+     "costs": 0.84,
+     "r": 2.0
+    },
+    {
+     "symbol": "PL",
+     "side": -1,
+     "opened": "2026-12-11",
+     "entry_slot": 5,
+     "entry_time": "10:00 AM",
+     "shares": 0,
+     "orig_shares": 1106,
+     "entry": 10.53,
+     "stop": 10.96,
+     "stop0": 10.96,
+     "risk": 0.43,
+     "half": false,
+     "days_held": 0,
+     "rv": 7.67,
+     "atr": 0.9868,
+     "sized_by": "risk",
+     "legs": [
+      {
+       "date": "2026-12-11",
+       "time": "10:15 AM",
+       "slot": 8,
+       "shares": 1106,
+       "price": 10.96,
+       "why": "stop"
+      }
+     ],
+     "carried": false,
+     "mfe": 0.1744187820789411,
+     "mae": 1.4418595779773815,
+     "pnl": -475.58,
+     "costs": 22.12,
+     "r": -1.0
+    },
+    {
+     "symbol": "CCL",
+     "side": -1,
+     "opened": "2026-12-11",
+     "entry_slot": 3,
+     "entry_time": "9:50 AM",
+     "shares": 0,
+     "orig_shares": 794,
+     "entry": 29.94,
+     "stop": 30.24,
+     "stop0": 30.24,
+     "risk": 0.3,
+     "half": false,
+     "days_held": 0,
+     "rv": 2.44,
+     "atr": 1.0634,
+     "sized_by": "position cap",
+     "legs": [
+      {
+       "date": "2026-12-11",
+       "time": "10:35 AM",
+       "slot": 12,
+       "shares": 794,
+       "price": 30.24,
+       "why": "stop"
+      }
+     ],
+     "carried": false,
+     "mfe": 0.0,
+     "mae": 1.2999997456868448,
+     "pnl": -238.2,
+     "costs": 15.88,
+     "r": -1.0
+    },
+    {
+     "symbol": "DVN",
+     "side": -1,
+     "opened": "2026-12-11",
+     "entry_slot": 3,
+     "entry_time": "9:50 AM",
+     "shares": 0,
+     "orig_shares": 583,
+     "entry": 40.76,
+     "stop": 41.21,
+     "stop0": 41.21,
+     "risk": 0.45,
+     "half": false,
+     "days_held": 0,
+     "rv": 3.26,
+     "atr": 1.1694,
+     "sized_by": "position cap",
+     "legs": [
+      {
+       "date": "2026-12-11",
+       "time": "10:45 AM",
+       "slot": 14,
+       "shares": 583,
+       "price": 41.21,
+       "why": "stop"
+      }
+     ],
+     "carried": false,
+     "mfe": 0.2666680230034678,
+     "mae": 1.4888895670572961,
+     "pnl": -262.35,
+     "costs": 11.66,
+     "r": -1.0
+    },
+    {
+     "symbol": "APA",
+     "side": -1,
+     "opened": "2026-12-11",
+     "entry_slot": 3,
+     "entry_time": "9:50 AM",
+     "shares": 0,
+     "orig_shares": 596,
+     "entry": 39.89,
+     "stop": 40.49,
+     "stop0": 40.49,
+     "risk": 0.6,
+     "half": false,
+     "days_held": 0,
+     "rv": 4.69,
+     "atr": 1.6291,
+     "sized_by": "position cap",
+     "legs": [
+      {
+       "date": "2026-12-11",
+       "time": "10:55 AM",
+       "slot": 16,
+       "shares": 596,
+       "price": 40.49,
+       "why": "stop"
+      }
+     ],
+     "carried": false,
+     "mfe": 0.06666920979817803,
+     "mae": 1.0000027974446606,
+     "pnl": -357.6,
+     "costs": 11.92,
+     "r": -1.0
+    },
+    {
+     "symbol": "SYM",
+     "side": -1,
+     "opened": "2026-12-11",
+     "entry_slot": 3,
+     "entry_time": "9:50 AM",
+     "shares": 0,
+     "orig_shares": 747,
+     "entry": 31.81,
+     "stop": 32.35,
+     "stop0": 32.35,
+     "risk": 0.54,
+     "half": false,
+     "days_held": 0,
+     "rv": 3.63,
+     "atr": 2.9939,
+     "sized_by": "position cap",
+     "legs": [
+      {
+       "date": "2026-12-11",
+       "time": "11:35 AM",
+       "slot": 24,
+       "shares": 747,
+       "price": 32.35,
+       "why": "stop"
+      }
+     ],
+     "carried": false,
+     "mfe": 0.3703692400896967,
+     "mae": 1.2777777777777801,
+     "pnl": -403.38,
+     "costs": 14.94,
+     "r": -1.0
+    },
+    {
+     "symbol": "BP",
+     "side": -1,
+     "opened": "2026-12-11",
+     "entry_slot": 3,
+     "entry_time": "9:50 AM",
+     "shares": 0,
+     "orig_shares": 566,
+     "entry": 41.95,
+     "stop": 41.95,
+     "stop0": 42.17,
+     "risk": 0.22,
+     "half": true,
+     "days_held": 0,
+     "rv": 2.16,
+     "atr": 0.8006,
+     "sized_by": "position cap",
+     "legs": [
+      {
+       "date": "2026-12-11",
+       "time": "10:00 AM",
+       "slot": 5,
+       "shares": 283,
+       "price": 41.73,
+       "why": "half at 1R"
+      },
+      {
+       "date": "2026-12-11",
+       "time": "11:45 AM",
+       "slot": 26,
+       "shares": 283,
+       "price": 41.95,
+       "why": "breakeven stop"
+      }
+     ],
+     "carried": false,
+     "mfe": 2.5454573197798425,
+     "mae": 0.38636294278230243,
+     "pnl": 62.26,
+     "costs": 11.32,
+     "r": 0.5
+    }
+   ],
+   "positions": [
+    {
+     "symbol": "U",
+     "side": -1,
+     "opened": "2026-12-10",
+     "entry_slot": 12,
+     "entry_time": "10:35 AM",
+     "shares": 185,
+     "orig_shares": 369,
+     "entry": 53.85,
+     "stop": 53.5,
+     "stop0": 55.11,
+     "risk": 1.26,
+     "half": true,
+     "days_held": 2,
+     "rv": 1.88,
+     "atr": 3.0005,
+     "sized_by": "risk",
+     "mfe": 1.8650793650793662,
+     "mae": 0.39682418581039075,
+     "mark": 52.599998474121094,
+     "unrealized": 231.25,
+     "legs_prev": [
+      {
+       "date": "2026-12-10",
+       "time": "12:40 PM",
+       "slot": 37,
+       "shares": 184,
+       "price": 52.59,
+       "why": "half at 1R"
+      }
+     ]
+    },
+    {
+     "symbol": "SHEL",
+     "side": -1,
+     "opened": "2026-12-11",
+     "entry_slot": 3,
+     "entry_time": "9:50 AM",
+     "shares": 127,
+     "orig_shares": 254,
+     "entry": 93.39,
+     "stop": 93.39,
+     "stop0": 93.73,
+     "risk": 0.34,
+     "half": true,
+     "days_held": 1,
+     "rv": 2.17,
+     "atr": 1.6224,
+     "sized_by": "position cap",
+     "mfe": 2.49999730727252,
+     "mae": 0.08822990866268214,
+     "mark": 92.73999786376953,
+     "unrealized": 82.55,
+     "legs_prev": [
+      {
+       "date": "2026-12-11",
+       "time": "10:00 AM",
+       "slot": 5,
+       "shares": 127,
+       "price": 93.05,
+       "why": "half at 1R"
+      }
+     ]
+    },
+    {
+     "symbol": "UAL",
+     "side": 1,
+     "opened": "2026-12-11",
+     "entry_slot": 8,
+     "entry_time": "10:15 AM",
+     "shares": 108,
+     "orig_shares": 215,
+     "entry": 110.4,
+     "stop": 110.4,
+     "stop0": 108.59,
+     "risk": 1.81,
+     "half": true,
+     "days_held": 1,
+     "rv": 2.83,
+     "atr": 4.7531,
+     "sized_by": "position cap",
+     "mfe": 1.8674026404955077,
+     "mae": 0.1160207506042849,
+     "mark": 112.5999984741211,
+     "unrealized": 237.6,
+     "legs_prev": [
+      {
+       "date": "2026-12-11",
+       "time": "10:30 AM",
+       "slot": 11,
+       "shares": 107,
+       "price": 112.21,
+       "why": "half at 1R"
+      }
+     ]
+    }
+   ],
+   "skipped": [
+    {
+     "symbol": "SARO",
+     "side": "long",
+     "time": "9:55 AM",
+     "price": 29.38,
+     "reason": "already 8 positions open"
+    },
+    {
+     "symbol": "LUV",
+     "side": "long",
+     "time": "9:55 AM",
+     "price": 44.06,
+     "reason": "already 8 positions open"
+    },
+    {
+     "symbol": "VKTX",
+     "side": "long",
+     "time": "9:55 AM",
+     "price": 41.15,
+     "reason": "already 8 positions open"
+    },
+    {
+     "symbol": "CHWY",
+     "side": "long",
+     "time": "9:55 AM",
+     "price": 25.98,
+     "reason": "already 8 positions open"
+    },
+    {
+     "symbol": "BIRK",
+     "side": "long",
+     "time": "10:00 AM",
+     "price": 25.83,
+     "reason": "already 8 positions open"
+    },
+    {
+     "symbol": "AAL",
+     "side": "long",
+     "time": "10:00 AM",
+     "price": 12.66,
+     "reason": "already 8 positions open"
+    },
+    {
+     "symbol": "HAL",
+     "side": "short",
+     "time": "10:00 AM",
+     "price": 28.47,
+     "reason": "already 8 positions open"
+    },
+    {
+     "symbol": "OXY",
+     "side": "short",
+     "time": "10:00 AM",
+     "price": 49.94,
+     "reason": "already 8 positions open"
+    },
+    {
+     "symbol": "BAC",
+     "side": "long",
+     "time": "10:05 AM",
+     "price": 45.43,
+     "reason": "already 8 positions open"
+    },
+    {
+     "symbol": "SE",
+     "side": "long",
+     "time": "10:05 AM",
+     "price": 71.56,
+     "reason": "already 8 positions open"
+    },
+    {
+     "symbol": "NCLH",
+     "side": "short",
+     "time": "12:40 PM",
+     "price": 19.22,
+     "reason": "down 2% on the day: no new trades"
+    },
+    {
+     "symbol": "FLEX",
+     "side": "long",
+     "time": "1:35 PM",
+     "price": 71.47,
+     "reason": "down 2% on the day: no new trades"
+    }
+   ],
+   "n_opened": 8,
+   "stopped_for_day": true,
+   "long_value": 12160.8,
+   "short_value": 21508.98,
+   "charges": {
+    "margin_interest": 0.0,
+    "borrow_fee": 5.38,
+    "nights": 3
+   },
+   "gross_end": 33669.78,
+   "last_slot": 76,
+   "final": true,
+   "picks": [
+    [
+     "SARO",
+     33.82,
+     0.8529
+    ],
+    [
+     "PL",
+     7.67,
+     0.9868
+    ],
+    [
+     "LUV",
+     5.1,
+     1.7505
+    ],
+    [
+     "APA",
+     4.69,
+     1.6291
+    ],
+    [
+     "VKTX",
+     4.58,
+     2.5096
+    ],
+    [
+     "SYM",
+     3.63,
+     2.9939
+    ],
+    [
+     "CHWY",
+     3.48,
+     1.2767
+    ],
+    [
+     "DVN",
+     3.26,
+     1.1694
+    ],
+    [
+     "BIRK",
+     3.14,
+     1.9097
+    ],
+    [
+     "AAL",
+     3.11,
+     0.5562
+    ],
+    [
+     "UAL",
+     2.83,
+     4.7531
+    ],
+    [
+     "NCLH",
+     2.76,
+     0.8546
+    ],
+    [
+     "HAL",
+     2.45,
+     1.0136
+    ],
+    [
+     "CCL",
+     2.44,
+     1.0634
+    ],
+    [
+     "FLEX",
+     2.39,
+     6.3453
+    ],
+    [
+     "BAC",
+     2.36,
+     1.1892
+    ],
+    [
+     "SE",
+     2.25,
+     3.3652
+    ],
+    [
+     "OXY",
+     2.19,
+     1.2816
+    ],
+    [
+     "SHEL",
+     2.17,
+     1.6224
+    ],
+    [
+     "BP",
+     2.16,
+     0.8006
+    ]
+   ],
+   "gate": 0,
+   "started": "09:31",
+   "picked_at": "09:36",
+   "pick_note": "499 in the pool, 53 checked closely",
+   "spy": {
+    "close": 705.7349853515625,
+    "equity": 96449.72
+   },
+   "spy_start": 96223.28
   }
  ],
  "spy": {

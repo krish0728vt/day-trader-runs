@@ -1,10 +1,10 @@
 {
  "date": "2026-12-11",
  "equity_start": 95140.73,
- "equity_end": 93338.4,
- "cash_end": 102682.67,
- "pnl": -1802.33,
- "ret_pct": -1.894,
+ "equity_end": 93329.11,
+ "cash_end": 102677.29,
+ "pnl": -1811.62,
+ "ret_pct": -1.904,
  "closed": [
   {
    "symbol": "VKTX",
@@ -358,18 +358,18 @@
    "shares": 185,
    "orig_shares": 369,
    "entry": 53.85,
-   "stop": 53.85,
+   "stop": 53.5,
    "stop0": 55.11,
    "risk": 1.26,
    "half": true,
-   "days_held": 1,
+   "days_held": 2,
    "rv": 1.88,
    "atr": 3.0005,
    "sized_by": "risk",
    "mfe": 1.8650793650793662,
    "mae": 0.39682418581039075,
-   "mark": 51.81999969482422,
-   "unrealized": 375.55,
+   "mark": 52.599998474121094,
+   "unrealized": 231.25,
    "legs_prev": [
     {
      "date": "2026-12-10",
@@ -394,14 +394,14 @@
    "stop0": 93.73,
    "risk": 0.34,
    "half": true,
-   "days_held": 0,
+   "days_held": 1,
    "rv": 2.17,
    "atr": 1.6224,
    "sized_by": "position cap",
    "mfe": 2.49999730727252,
    "mae": 0.08822990866268214,
-   "mark": 92.82499694824219,
-   "unrealized": 71.76,
+   "mark": 92.73999786376953,
+   "unrealized": 82.55,
    "legs_prev": [
     {
      "date": "2026-12-11",
@@ -426,14 +426,14 @@
    "stop0": 108.59,
    "risk": 1.81,
    "half": true,
-   "days_held": 0,
+   "days_held": 1,
    "rv": 2.83,
    "atr": 4.7531,
    "sized_by": "position cap",
    "mfe": 1.8674026404955077,
    "mae": 0.1160207506042849,
-   "mark": 111.4000015258789,
-   "unrealized": 108.0,
+   "mark": 112.5999984741211,
+   "unrealized": 237.6,
    "legs_prev": [
     {
      "date": "2026-12-11",
@@ -534,16 +534,16 @@
  ],
  "n_opened": 8,
  "stopped_for_day": true,
- "long_value": 12031.2,
- "short_value": 21375.47,
+ "long_value": 12160.8,
+ "short_value": 21508.98,
  "charges": {
   "margin_interest": 0.0,
-  "borrow_fee": 0.0,
-  "nights": 0
+  "borrow_fee": 5.38,
+  "nights": 3
  },
- "gross_end": 33406.67,
- "last_slot": 70,
- "final": false,
+ "gross_end": 33669.78,
+ "last_slot": 76,
+ "final": true,
  "picks": [
   [
    "SARO",
@@ -651,8 +651,8 @@
  "picked_at": "09:36",
  "pick_note": "499 in the pool, 53 checked closely",
  "spy": {
-  "close": 705.72998046875,
-  "equity": 96449.04
+  "close": 705.7349853515625,
+  "equity": 96449.72
  },
  "spy_start": 96223.28
 }
