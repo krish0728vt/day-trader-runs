@@ -1,10 +1,10 @@
 {
  "date": "2026-12-11",
  "equity_start": 95140.73,
- "equity_end": 93318.55,
+ "equity_end": 93284.5,
  "cash_end": 102682.67,
- "pnl": -1822.18,
- "ret_pct": -1.915,
+ "pnl": -1856.23,
+ "ret_pct": -1.951,
  "closed": [
   {
    "symbol": "VKTX",
@@ -368,8 +368,8 @@
    "sized_by": "risk",
    "mfe": 1.8650793650793662,
    "mae": 0.39682418581039075,
-   "mark": 52.709999084472656,
-   "unrealized": 210.9,
+   "mark": 52.9900016784668,
+   "unrealized": 159.1,
    "legs_prev": [
     {
      "date": "2026-12-10",
@@ -400,8 +400,8 @@
    "sized_by": "position cap",
    "mfe": 2.49999730727252,
    "mae": 0.08822990866268214,
-   "mark": 93.19000244140625,
-   "unrealized": 25.4,
+   "mark": 93.08000183105469,
+   "unrealized": 39.37,
    "legs_prev": [
     {
      "date": "2026-12-11",
@@ -432,8 +432,8 @@
    "sized_by": "position cap",
    "mfe": 1.8674026404955077,
    "mae": 0.1160207506042849,
-   "mark": 113.16999816894531,
-   "unrealized": 299.16,
+   "mark": 113.20500183105469,
+   "unrealized": 302.94,
    "legs_prev": [
     {
      "date": "2026-12-11",
@@ -516,19 +516,26 @@
    "time": "10:05 AM",
    "price": 71.56,
    "reason": "already 8 positions open"
+  },
+  {
+   "symbol": "NCLH",
+   "side": "short",
+   "time": "12:40 PM",
+   "price": 19.22,
+   "reason": "down 2% on the day: no new trades"
   }
  ],
  "n_opened": 8,
  "stopped_for_day": true,
- "long_value": 12222.36,
- "short_value": 21586.48,
+ "long_value": 12226.14,
+ "short_value": 21624.31,
  "charges": {
   "margin_interest": 0.0,
   "borrow_fee": 0.0,
   "nights": 0
  },
- "gross_end": 33808.84,
- "last_slot": 34,
+ "gross_end": 33850.45,
+ "last_slot": 40,
  "final": false,
  "picks": [
   [
@@ -637,8 +644,8 @@
  "picked_at": "09:36",
  "pick_note": "499 in the pool, 53 checked closely",
  "spy": {
-  "close": 708.469970703125,
-  "equity": 96821.68
+  "close": 709.7525024414062,
+  "equity": 96996.1
  },
  "spy_start": 96223.28
 }
