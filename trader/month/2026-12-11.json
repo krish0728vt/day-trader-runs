@@ -1,10 +1,10 @@
 {
  "date": "2026-12-11",
  "equity_start": 95140.73,
- "equity_end": 93278.14,
+ "equity_end": 93338.4,
  "cash_end": 102682.67,
- "pnl": -1862.59,
- "ret_pct": -1.958,
+ "pnl": -1802.33,
+ "ret_pct": -1.894,
  "closed": [
   {
    "symbol": "VKTX",
@@ -368,8 +368,8 @@
    "sized_by": "risk",
    "mfe": 1.8650793650793662,
    "mae": 0.39682418581039075,
-   "mark": 52.07500076293945,
-   "unrealized": 328.37,
+   "mark": 51.81999969482422,
+   "unrealized": 375.55,
    "legs_prev": [
     {
      "date": "2026-12-10",
@@ -400,8 +400,8 @@
    "sized_by": "position cap",
    "mfe": 2.49999730727252,
    "mae": 0.08822990866268214,
-   "mark": 93.02999877929688,
-   "unrealized": 45.72,
+   "mark": 92.82499694824219,
+   "unrealized": 71.76,
    "legs_prev": [
     {
      "date": "2026-12-11",
@@ -432,8 +432,8 @@
    "sized_by": "position cap",
    "mfe": 1.8674026404955077,
    "mae": 0.1160207506042849,
-   "mark": 111.5199966430664,
-   "unrealized": 120.96,
+   "mark": 111.4000015258789,
+   "unrealized": 108.0,
    "legs_prev": [
     {
      "date": "2026-12-11",
@@ -534,15 +534,15 @@
  ],
  "n_opened": 8,
  "stopped_for_day": true,
- "long_value": 12044.16,
- "short_value": 21448.68,
+ "long_value": 12031.2,
+ "short_value": 21375.47,
  "charges": {
   "margin_interest": 0.0,
   "borrow_fee": 0.0,
   "nights": 0
  },
- "gross_end": 33492.84,
- "last_slot": 64,
+ "gross_end": 33406.67,
+ "last_slot": 70,
  "final": false,
  "picks": [
   [
@@ -651,8 +651,8 @@
  "picked_at": "09:36",
  "pick_note": "499 in the pool, 53 checked closely",
  "spy": {
-  "close": 707.40869140625,
-  "equity": 96677.34
+  "close": 705.72998046875,
+  "equity": 96449.04
  },
  "spy_start": 96223.28
 }
