@@ -1,10 +1,10 @@
 {
  "date": "2026-12-14",
  "equity_start": 93329.11,
- "equity_end": 92949.08,
- "cash_end": 66310.98,
- "pnl": -380.03,
- "ret_pct": -0.407,
+ "equity_end": 92859.25,
+ "cash_end": 78988.13,
+ "pnl": -469.86,
+ "ret_pct": -0.503,
  "closed": [
   {
    "symbol": "U",
@@ -167,6 +167,82 @@
    "pnl": 156.24,
    "costs": 5.04,
    "r": 0.5
+  },
+  {
+   "symbol": "KLAC",
+   "side": 1,
+   "opened": "2026-12-14",
+   "entry_slot": 3,
+   "entry_time": "9:50 AM",
+   "shares": 0,
+   "orig_shares": 164,
+   "entry": 142.23,
+   "stop": 140.43,
+   "stop0": 140.43,
+   "risk": 1.8,
+   "half": false,
+   "days_held": 0,
+   "rv": 2.03,
+   "atr": 11.0743,
+   "sized_by": "position cap",
+   "legs": [
+    {
+     "date": "2026-12-14",
+     "time": "11:00 AM",
+     "slot": 17,
+     "shares": 164,
+     "price": 140.43,
+     "why": "stop"
+    }
+   ],
+   "carried": false,
+   "mfe": 0.494441731770839,
+   "mae": 1.0861145019531193,
+   "pnl": -295.2,
+   "costs": 3.28,
+   "r": -1.0
+  },
+  {
+   "symbol": "FER",
+   "side": 1,
+   "opened": "2026-12-14",
+   "entry_slot": 4,
+   "entry_time": "9:55 AM",
+   "shares": 0,
+   "orig_shares": 381,
+   "entry": 61.18,
+   "stop": 61.18,
+   "stop0": 60.97,
+   "risk": 0.21,
+   "half": true,
+   "days_held": 0,
+   "rv": 6.53,
+   "atr": 1.7285,
+   "sized_by": "position cap",
+   "legs": [
+    {
+     "date": "2026-12-14",
+     "time": "10:35 AM",
+     "slot": 12,
+     "shares": 190,
+     "price": 61.39,
+     "why": "half at 1R"
+    },
+    {
+     "date": "2026-12-14",
+     "time": "11:05 AM",
+     "slot": 18,
+     "shares": 191,
+     "price": 61.18,
+     "why": "breakeven stop"
+    }
+   ],
+   "carried": false,
+   "mfe": 1.7142900739397335,
+   "mae": 0.7619025820777516,
+   "pnl": 39.9,
+   "costs": 7.62,
+   "r": 0.5
   }
  ],
  "positions": [
@@ -189,8 +265,8 @@
    "sized_by": "position cap",
    "mfe": 1.9889502762430906,
    "mae": 0.1160207506042849,
-   "mark": 111.52999877929688,
-   "unrealized": 122.04,
+   "mark": 111.77999877929688,
+   "unrealized": 149.04,
    "legs_prev": [
     {
      "date": "2026-12-11",
@@ -220,32 +296,9 @@
    "atr": 8.9062,
    "sized_by": "risk",
    "mfe": 0.31361127322947724,
-   "mae": 0.5562119342871649,
-   "mark": 164.91000366210938,
-   "unrealized": -259.44,
-   "legs_prev": []
-  },
-  {
-   "symbol": "KLAC",
-   "side": 1,
-   "opened": "2026-12-14",
-   "entry_slot": 3,
-   "entry_time": "9:50 AM",
-   "shares": 164,
-   "orig_shares": 164,
-   "entry": 142.23,
-   "stop": 140.43,
-   "stop0": 140.43,
-   "risk": 1.8,
-   "half": false,
-   "days_held": 0,
-   "rv": 2.03,
-   "atr": 11.0743,
-   "sized_by": "position cap",
-   "mfe": 0.494441731770839,
-   "mae": 0.7944427490234318,
-   "mark": 141.01499938964844,
-   "unrealized": -199.26,
+   "mae": 0.6449702336237958,
+   "mark": 165.1999969482422,
+   "unrealized": -219.42,
    "legs_prev": []
   },
   {
@@ -267,8 +320,8 @@
    "sized_by": "position cap",
    "mfe": 1.1376789480015885,
    "mae": 0.31159641431725216,
-   "mark": 138.6699981689453,
-   "unrealized": 88.4,
+   "mark": 138.4550018310547,
+   "unrealized": 70.13,
    "legs_prev": [
     {
      "date": "2026-12-14",
@@ -276,38 +329,6 @@
      "slot": 10,
      "shares": 84,
      "price": 139.01,
-     "why": "half at 1R"
-    }
-   ]
-  },
-  {
-   "symbol": "FER",
-   "side": 1,
-   "opened": "2026-12-14",
-   "entry_slot": 4,
-   "entry_time": "9:55 AM",
-   "shares": 191,
-   "orig_shares": 381,
-   "entry": 61.18,
-   "stop": 61.18,
-   "stop0": 60.97,
-   "risk": 0.21,
-   "half": true,
-   "days_held": 0,
-   "rv": 6.53,
-   "atr": 1.7285,
-   "sized_by": "position cap",
-   "mfe": 1.7142900739397335,
-   "mae": 0.7619025820777516,
-   "mark": 61.27000045776367,
-   "unrealized": 17.19,
-   "legs_prev": [
-    {
-     "date": "2026-12-14",
-     "time": "10:35 AM",
-     "slot": 12,
-     "shares": 190,
-     "price": 61.39,
      "why": "half at 1R"
     }
    ]
@@ -331,8 +352,8 @@
    "sized_by": "risk",
    "mfe": 0.7559532892136374,
    "mae": 0.10714467366536189,
-   "mark": 37.0536994934082,
-   "unrealized": 281.0,
+   "mark": 37.125,
+   "unrealized": 241.43,
    "legs_prev": []
   },
   {
@@ -354,8 +375,8 @@
    "sized_by": "risk",
    "mfe": 0.6020416726871402,
    "mae": 0.36734686092454677,
-   "mark": 11.779999732971191,
-   "unrealized": 76.16,
+   "mark": 11.704999923706055,
+   "unrealized": 147.56,
    "legs_prev": []
   },
   {
@@ -375,10 +396,33 @@
    "rv": 2.48,
    "atr": 28.8115,
    "sized_by": "position cap",
-   "mfe": 0.32671420264790424,
-   "mae": 0.03816421159350798,
-   "mark": 676.510009765625,
-   "unrealized": 45.56,
+   "mfe": 0.3450340678673699,
+   "mae": 0.20458052540553087,
+   "mark": 677.3323974609375,
+   "unrealized": 17.6,
+   "legs_prev": []
+  },
+  {
+   "symbol": "LLY",
+   "side": 1,
+   "opened": "2026-12-14",
+   "entry_slot": 21,
+   "entry_time": "11:20 AM",
+   "shares": 16,
+   "orig_shares": 16,
+   "entry": 1377.19,
+   "stop": 1365.95,
+   "stop0": 1365.95,
+   "risk": 11.24,
+   "half": false,
+   "days_held": 0,
+   "rv": 2.24,
+   "atr": 38.2251,
+   "sized_by": "position cap",
+   "mfe": 0.0293611682606713,
+   "mae": 0.17971139276579667,
+   "mark": 1375.5899658203125,
+   "unrealized": -25.6,
    "legs_prev": []
   }
  ],
@@ -412,17 +456,17 @@
    "reason": "already 8 positions open"
   }
  ],
- "n_opened": 9,
+ "n_opened": 10,
  "stopped_for_day": false,
- "long_value": 81418.8,
- "short_value": 54780.7,
+ "long_value": 68647.95,
+ "short_value": 54776.84,
  "charges": {
   "margin_interest": 0.0,
   "borrow_fee": 0.0,
   "nights": 0
  },
- "gross_end": 136199.5,
- "last_slot": 16,
+ "gross_end": 123424.79,
+ "last_slot": 22,
  "final": false,
  "picks": [
   [
@@ -531,8 +575,8 @@
  "picked_at": "09:36",
  "pick_note": "498 in the pool, 53 checked closely",
  "spy": {
-  "close": 708.10498046875,
-  "equity": 96772.04
+  "close": 708.0700073242188,
+  "equity": 96767.28
  },
  "spy_start": 96449.72
 }
