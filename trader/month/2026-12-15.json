@@ -1,10 +1,10 @@
 {
  "date": "2026-12-15",
  "equity_start": 91650.74,
- "equity_end": 91482.08,
+ "equity_end": 91580.55,
  "cash_end": 191827.83,
- "pnl": -168.66,
- "ret_pct": -0.184,
+ "pnl": -70.19,
+ "ret_pct": -0.077,
  "closed": [
   {
    "symbol": "META",
@@ -333,8 +333,8 @@
    "sized_by": "position cap",
    "mfe": 3.452064827696902,
    "mae": 0.41781490796234433,
-   "mark": 155.91000366210938,
-   "unrealized": 112.42,
+   "mark": 155.61000061035156,
+   "unrealized": 134.32,
    "legs_prev": [
     {
      "date": "2026-12-15",
@@ -365,8 +365,8 @@
    "sized_by": "risk",
    "mfe": 1.1915482641945385,
    "mae": 0.0,
-   "mark": 146.8249969482422,
-   "unrealized": 231.73,
+   "mark": 146.625,
+   "unrealized": 244.72,
    "legs_prev": [
     {
      "date": "2026-12-15",
@@ -397,8 +397,8 @@
    "sized_by": "position cap",
    "mfe": 3.8073383296301646,
    "mae": 0.39449821262184215,
-   "mark": 251.1300048828125,
-   "unrealized": 123.3,
+   "mark": 250.7550048828125,
+   "unrealized": 140.17,
    "legs_prev": [
     {
      "date": "2026-12-15",
@@ -427,10 +427,10 @@
    "rv": 3.9,
    "atr": 0.6293,
    "sized_by": "risk",
-   "mfe": 0.3148149560998987,
+   "mfe": 0.4814819053367332,
    "mae": 0.3055572509765625,
-   "mark": 26.61009979248047,
-   "unrealized": 118.64,
+   "mark": 26.524999618530273,
+   "unrealized": 190.8,
    "legs_prev": []
   },
   {
@@ -452,8 +452,8 @@
    "sized_by": "position cap",
    "mfe": 0.369861759551587,
    "mae": 0.917807592104556,
-   "mark": 197.75,
-   "unrealized": 56.35,
+   "mark": 198.1999969482422,
+   "unrealized": 4.6,
    "legs_prev": []
   },
   {
@@ -475,8 +475,8 @@
    "sized_by": "position cap",
    "mfe": 0.8437504768371573,
    "mae": 0.1250038146972665,
-   "mark": 104.16999816894531,
-   "unrealized": 41.61,
+   "mark": 104.05000305175781,
+   "unrealized": 67.89,
    "legs_prev": []
   }
  ],
@@ -527,14 +527,14 @@
  "n_opened": 12,
  "stopped_for_day": false,
  "long_value": 0,
- "short_value": 100345.75,
+ "short_value": 100247.28,
  "charges": {
   "margin_interest": 0.0,
   "borrow_fee": 0.0,
   "nights": 0
  },
- "gross_end": 100345.75,
- "last_slot": 64,
+ "gross_end": 100247.28,
+ "last_slot": 70,
  "final": false,
  "picks": [
   [
@@ -643,8 +643,8 @@
  "picked_at": "09:36",
  "pick_note": "500 in the pool, 53 checked closely",
  "spy": {
-  "close": 692.9099731445312,
-  "equity": 94705.52
+  "close": 692.4099731445312,
+  "equity": 94637.52
  },
  "spy_start": 95641.2
 }
