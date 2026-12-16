@@ -1,10 +1,10 @@
 {
  "date": "2026-12-16",
  "equity_start": 91647.57,
- "equity_end": 90269.49,
- "cash_end": 168065.09,
- "pnl": -1378.08,
- "ret_pct": -1.504,
+ "equity_end": 90397.3,
+ "cash_end": 149944.92,
+ "pnl": -1250.27,
+ "ret_pct": -1.364,
  "closed": [
   {
    "symbol": "CI",
@@ -402,8 +402,8 @@
    "sized_by": "risk",
    "mfe": 1.602817761058535,
    "mae": 0.0,
-   "mark": 147.19000244140625,
-   "unrealized": 208.0,
+   "mark": 146.97000122070312,
+   "unrealized": 222.3,
    "legs_prev": [
     {
      "date": "2026-12-15",
@@ -434,8 +434,8 @@
    "sized_by": "risk",
    "mfe": 0.3178289842235974,
    "mae": 0.5271323743716666,
-   "mark": 79.2699966430664,
-   "unrealized": 3.54,
+   "mark": 79.58499908447266,
+   "unrealized": -52.21,
    "legs_prev": []
   },
   {
@@ -457,8 +457,8 @@
    "sized_by": "position cap",
    "mfe": 0.9483725506326401,
    "mae": 0.9619532046110758,
-   "mark": 538.7100219726562,
-   "unrealized": 128.52,
+   "mark": 538.2100219726562,
+   "unrealized": 149.52,
    "legs_prev": []
   },
   {
@@ -480,8 +480,8 @@
    "sized_by": "position cap",
    "mfe": 0.3999993218315959,
    "mae": 0.12222425672743181,
-   "mark": 47.65999984741211,
-   "unrealized": 28.8,
+   "mark": 47.4900016784668,
+   "unrealized": 110.4,
    "legs_prev": []
   },
   {
@@ -503,8 +503,31 @@
    "sized_by": "risk",
    "mfe": 0.18014705882353013,
    "mae": 0.2830876182107357,
-   "mark": 51.755001068115234,
-   "unrealized": -44.52,
+   "mark": 51.35499954223633,
+   "unrealized": 22.68,
+   "legs_prev": []
+  },
+  {
+   "symbol": "UNH",
+   "side": 1,
+   "opened": "2026-12-16",
+   "entry_slot": 34,
+   "entry_time": "12:25 PM",
+   "shares": 53,
+   "orig_shares": 53,
+   "entry": 341.88,
+   "stop": 333.26,
+   "stop0": 333.26,
+   "risk": 8.62,
+   "half": false,
+   "days_held": 0,
+   "rv": 1.59,
+   "atr": 9.7773,
+   "sized_by": "risk",
+   "mfe": 0.0,
+   "mae": 0.0,
+   "mark": 341.88,
+   "unrealized": 0.0,
    "legs_prev": []
   }
  ],
@@ -538,17 +561,17 @@
    "reason": "already 8 positions open"
   }
  ],
- "n_opened": 11,
+ "n_opened": 12,
  "stopped_for_day": false,
- "long_value": 0,
- "short_value": 77795.6,
+ "long_value": 18119.64,
+ "short_value": 77667.26,
  "charges": {
   "margin_interest": 0.0,
   "borrow_fee": 0.0,
   "nights": 0
  },
- "gross_end": 77795.6,
- "last_slot": 28,
+ "gross_end": 95786.9,
+ "last_slot": 34,
  "final": false,
  "picks": [
   [
@@ -657,8 +680,8 @@
  "picked_at": "09:36",
  "pick_note": "499 in the pool, 53 checked closely",
  "spy": {
-  "close": 692.1199951171875,
-  "equity": 94598.08
+  "close": 692.4500122070312,
+  "equity": 94642.96
  },
  "spy_start": 94402.43
 }
