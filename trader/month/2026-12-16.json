@@ -1,10 +1,10 @@
 {
  "date": "2026-12-16",
  "equity_start": 91647.57,
- "equity_end": 89275.09,
- "cash_end": 149944.39,
- "pnl": -2372.48,
- "ret_pct": -2.589,
+ "equity_end": 88990.41,
+ "cash_end": 117493.03,
+ "pnl": -2657.16,
+ "ret_pct": -2.899,
  "closed": [
   {
    "symbol": "CI",
@@ -380,6 +380,74 @@
    "pnl": 138.32,
    "costs": 10.66,
    "r": 0.5
+  },
+  {
+   "symbol": "IRDM",
+   "side": -1,
+   "opened": "2026-12-16",
+   "entry_slot": 11,
+   "entry_time": "10:30 AM",
+   "shares": 0,
+   "orig_shares": 480,
+   "entry": 47.72,
+   "stop": 48.62,
+   "stop0": 48.62,
+   "risk": 0.9,
+   "half": false,
+   "days_held": 0,
+   "rv": 7.45,
+   "atr": 1.8689,
+   "sized_by": "position cap",
+   "legs": [
+    {
+     "date": "2026-12-16",
+     "time": "2:45 PM",
+     "slot": 62,
+     "shares": 480,
+     "price": 48.62,
+     "why": "stop"
+    }
+   ],
+   "carried": false,
+   "mfe": 0.6500018649631064,
+   "mae": 1.1444444444444457,
+   "pnl": -432.0,
+   "costs": 9.6,
+   "r": -1.0
+  },
+  {
+   "symbol": "RKLB",
+   "side": -1,
+   "opened": "2026-12-16",
+   "entry_slot": 12,
+   "entry_time": "10:35 AM",
+   "shares": 0,
+   "orig_shares": 168,
+   "entry": 51.49,
+   "stop": 54.21,
+   "stop0": 54.21,
+   "risk": 2.72,
+   "half": false,
+   "days_held": 0,
+   "rv": 2.93,
+   "atr": 4.218,
+   "sized_by": "risk",
+   "legs": [
+    {
+     "date": "2026-12-16",
+     "time": "2:45 PM",
+     "slot": 62,
+     "shares": 168,
+     "price": 54.21,
+     "why": "stop"
+    }
+   ],
+   "carried": false,
+   "mfe": 0.3565810147453764,
+   "mae": 1.1121321285472188,
+   "pnl": -456.96,
+   "costs": 3.36,
+   "r": -1.0
   }
  ],
  "positions": [
@@ -402,8 +470,8 @@
    "sized_by": "risk",
    "mfe": 1.602817761058535,
    "mae": 0.0,
-   "mark": 146.30999755859375,
-   "unrealized": 265.2,
+   "mark": 146.64999389648438,
+   "unrealized": 243.1,
    "legs_prev": [
     {
      "date": "2026-12-15",
@@ -434,8 +502,8 @@
    "sized_by": "risk",
    "mfe": 0.3178289842235974,
    "mae": 0.7093033901480716,
-   "mark": 80.37000274658203,
-   "unrealized": -191.16,
+   "mark": 80.5,
+   "unrealized": -214.17,
    "legs_prev": []
   },
   {
@@ -457,54 +525,8 @@
    "sized_by": "position cap",
    "mfe": 0.9483725506326401,
    "mae": 0.9619532046110758,
-   "mark": 542.0238037109375,
-   "unrealized": -10.66,
-   "legs_prev": []
-  },
-  {
-   "symbol": "IRDM",
-   "side": -1,
-   "opened": "2026-12-16",
-   "entry_slot": 11,
-   "entry_time": "10:30 AM",
-   "shares": 480,
-   "orig_shares": 480,
-   "entry": 47.72,
-   "stop": 48.62,
-   "stop0": 48.62,
-   "risk": 0.9,
-   "half": false,
-   "days_held": 0,
-   "rv": 7.45,
-   "atr": 1.8689,
-   "sized_by": "position cap",
-   "mfe": 0.6500018649631064,
-   "mae": 0.8444439358181436,
-   "mark": 48.40999984741211,
-   "unrealized": -331.2,
-   "legs_prev": []
-  },
-  {
-   "symbol": "RKLB",
-   "side": -1,
-   "opened": "2026-12-16",
-   "entry_slot": 12,
-   "entry_time": "10:35 AM",
-   "shares": 168,
-   "orig_shares": 168,
-   "entry": 51.49,
-   "stop": 54.21,
-   "stop0": 54.21,
-   "risk": 2.72,
-   "half": false,
-   "days_held": 0,
-   "rv": 2.93,
-   "atr": 4.218,
-   "sized_by": "risk",
-   "mfe": 0.3565810147453764,
-   "mae": 0.8345217424280496,
-   "mark": 53.69499969482422,
-   "unrealized": -370.44,
+   "mark": 540.8800048828125,
+   "unrealized": 37.38,
    "legs_prev": []
   },
   {
@@ -525,9 +547,9 @@
    "atr": 9.7773,
    "sized_by": "risk",
    "mfe": 0.21668711073291003,
-   "mae": 0.1738105853490714,
-   "mark": 341.29998779296875,
-   "unrealized": -31.27,
+   "mae": 0.3018535733361079,
+   "mark": 339.5299987792969,
+   "unrealized": -125.08,
    "legs_prev": []
   }
  ],
@@ -563,15 +585,15 @@
  ],
  "n_opened": 12,
  "stopped_for_day": true,
- "long_value": 18088.9,
- "short_value": 78758.2,
+ "long_value": 17995.09,
+ "short_value": 46497.71,
  "charges": {
   "margin_interest": 0.0,
   "borrow_fee": 0.0,
   "nights": 0
  },
- "gross_end": 96847.1,
- "last_slot": 58,
+ "gross_end": 64492.8,
+ "last_slot": 64,
  "final": false,
  "picks": [
   [
@@ -680,8 +702,8 @@
  "picked_at": "09:36",
  "pick_note": "499 in the pool, 53 checked closely",
  "spy": {
-  "close": 697.2000122070312,
-  "equity": 95288.96
+  "close": 696.6199951171875,
+  "equity": 95210.08
  },
  "spy_start": 94402.43
 }
