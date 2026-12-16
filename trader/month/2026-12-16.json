@@ -1,10 +1,10 @@
 {
  "date": "2026-12-16",
  "equity_start": 91647.57,
- "equity_end": 90383.32,
- "cash_end": 116197.41,
- "pnl": -1264.25,
- "ret_pct": -1.379,
+ "equity_end": 90439.51,
+ "cash_end": 147746.85,
+ "pnl": -1208.06,
+ "ret_pct": -1.318,
  "closed": [
   {
    "symbol": "CI",
@@ -266,7 +266,7 @@
    ],
    "carried": false,
    "mfe": 0.7499832153320085,
-   "mae": 1.1500030517578352,
+   "mae": 1.200013732910179,
    "pnl": -50.4,
    "costs": 5.04,
    "r": -1.0
@@ -290,10 +290,10 @@
    "rv": 4.19,
    "atr": 5.2903,
    "sized_by": "risk",
-   "mfe": 1.557746306943218,
+   "mfe": 1.602817761058535,
    "mae": 0.0,
-   "mark": 146.02999877929688,
-   "unrealized": 283.4,
+   "mark": 145.27000427246094,
+   "unrealized": 332.8,
    "legs_prev": [
     {
      "date": "2026-12-15",
@@ -322,10 +322,10 @@
    "rv": 4.39,
    "atr": 5.5216,
    "sized_by": "risk",
-   "mfe": 0.11240310077519622,
+   "mfe": 0.27906988572704944,
    "mae": 0.5271323743716666,
-   "mark": 79.8499984741211,
-   "unrealized": -99.12,
+   "mark": 79.31500244140625,
+   "unrealized": -4.43,
    "legs_prev": []
   },
   {
@@ -345,10 +345,10 @@
    "rv": 3.89,
    "atr": 21.98,
    "sized_by": "position cap",
-   "mfe": 0.1297551030698005,
+   "mfe": 0.33559948465098255,
    "mae": 0.9619532046110758,
-   "mark": 546.7949829101562,
-   "unrealized": -211.05,
+   "mark": 539.2999877929688,
+   "unrealized": 103.74,
    "legs_prev": []
   },
   {
@@ -370,8 +370,8 @@
    "sized_by": "position cap",
    "mfe": 0.5865393418532086,
    "mae": 0.8267326354980534,
-   "mark": 43.13999938964844,
-   "unrealized": -122.59,
+   "mark": 43.09000015258789,
+   "unrealized": -95.94,
    "legs_prev": []
   },
   {
@@ -392,9 +392,9 @@
    "atr": 2.7163,
    "sized_by": "position cap",
    "mfe": 0.9693852638711741,
-   "mae": 0.06122137575733361,
-   "mark": 82.68000030517578,
-   "unrealized": 159.03,
+   "mae": 0.3877516765983732,
+   "mark": 81.73999786376953,
+   "unrealized": -103.23,
    "legs_prev": []
   },
   {
@@ -415,9 +415,55 @@
    "atr": 12.0341,
    "sized_by": "risk",
    "mfe": 0.018655691573869572,
-   "mae": 0.600745813170475,
-   "mark": 121.77999877929688,
-   "unrealized": -178.5,
+   "mae": 0.936567278050664,
+   "mark": 121.5199966430664,
+   "unrealized": -222.7,
+   "legs_prev": []
+  },
+  {
+   "symbol": "IRDM",
+   "side": -1,
+   "opened": "2026-12-16",
+   "entry_slot": 11,
+   "entry_time": "10:30 AM",
+   "shares": 480,
+   "orig_shares": 480,
+   "entry": 47.72,
+   "stop": 48.62,
+   "stop0": 48.62,
+   "risk": 0.9,
+   "half": false,
+   "days_held": 0,
+   "rv": 7.45,
+   "atr": 1.8689,
+   "sized_by": "position cap",
+   "mfe": 0.277776421440971,
+   "mae": 0.12222425672743181,
+   "mark": 47.77000045776367,
+   "unrealized": -24.0,
+   "legs_prev": []
+  },
+  {
+   "symbol": "RKLB",
+   "side": -1,
+   "opened": "2026-12-16",
+   "entry_slot": 12,
+   "entry_time": "10:35 AM",
+   "shares": 168,
+   "orig_shares": 168,
+   "entry": 51.49,
+   "stop": 54.21,
+   "stop0": 54.21,
+   "risk": 2.72,
+   "half": false,
+   "days_held": 0,
+   "rv": 2.93,
+   "atr": 4.218,
+   "sized_by": "risk",
+   "mfe": 0.09558840358958598,
+   "mae": 0.2830876182107357,
+   "mark": 52.040000915527344,
+   "unrealized": -92.4,
    "legs_prev": []
   }
  ],
@@ -442,19 +488,26 @@
    "time": "10:05 AM",
    "price": 111.32,
    "reason": "already 8 positions open"
+  },
+  {
+   "symbol": "QCOM",
+   "side": "long",
+   "time": "10:35 AM",
+   "price": 153.36,
+   "reason": "already 8 positions open"
   }
  ],
- "n_opened": 9,
+ "n_opened": 11,
  "stopped_for_day": false,
- "long_value": 43770.32,
- "short_value": 69584.41,
+ "long_value": 43463.86,
+ "short_value": 100771.2,
  "charges": {
   "margin_interest": 0.0,
   "borrow_fee": 0.0,
   "nights": 0
  },
- "gross_end": 113354.73,
- "last_slot": 10,
+ "gross_end": 144235.05,
+ "last_slot": 16,
  "final": false,
  "picks": [
   [
@@ -563,8 +616,8 @@
  "picked_at": "09:36",
  "pick_note": "499 in the pool, 53 checked closely",
  "spy": {
-  "close": 691.5399780273438,
-  "equity": 94519.2
+  "close": 690.6599731445312,
+  "equity": 94399.52
  },
  "spy_start": 94402.43
 }
