@@ -1,10 +1,10 @@
 {
  "date": "2026-12-16",
  "equity_start": 91647.57,
- "equity_end": 90568.75,
+ "equity_end": 89652.95,
  "cash_end": 149944.39,
- "pnl": -1078.82,
- "ret_pct": -1.177,
+ "pnl": -1994.62,
+ "ret_pct": -2.176,
  "closed": [
   {
    "symbol": "CI",
@@ -402,8 +402,8 @@
    "sized_by": "risk",
    "mfe": 1.602817761058535,
    "mae": 0.0,
-   "mark": 145.74000549316406,
-   "unrealized": 302.25,
+   "mark": 146.63999938964844,
+   "unrealized": 243.75,
    "legs_prev": [
     {
      "date": "2026-12-15",
@@ -433,9 +433,9 @@
    "atr": 5.5216,
    "sized_by": "risk",
    "mfe": 0.3178289842235974,
-   "mae": 0.5271323743716666,
-   "mark": 79.98500061035156,
-   "unrealized": -123.02,
+   "mae": 0.546510445055109,
+   "mark": 80.3550033569336,
+   "unrealized": -188.51,
    "legs_prev": []
   },
   {
@@ -457,8 +457,8 @@
    "sized_by": "position cap",
    "mfe": 0.9483725506326401,
    "mae": 0.9619532046110758,
-   "mark": 537.1500244140625,
-   "unrealized": 194.04,
+   "mark": 541.25,
+   "unrealized": 21.84,
    "legs_prev": []
   },
   {
@@ -479,9 +479,9 @@
    "atr": 1.8689,
    "sized_by": "position cap",
    "mfe": 0.6500018649631064,
-   "mae": 0.12222425672743181,
-   "mark": 47.34000015258789,
-   "unrealized": 182.4,
+   "mae": 0.6500003390842026,
+   "mark": 48.060001373291016,
+   "unrealized": -163.2,
    "legs_prev": []
   },
   {
@@ -502,9 +502,9 @@
    "atr": 4.218,
    "sized_by": "risk",
    "mfe": 0.3565810147453764,
-   "mae": 0.2830876182107357,
-   "mark": 50.97999954223633,
-   "unrealized": 85.68,
+   "mae": 0.6984197953168075,
+   "mark": 52.80500030517578,
+   "unrealized": -220.92,
    "legs_prev": []
   },
   {
@@ -525,9 +525,9 @@
    "atr": 9.7773,
    "sized_by": "risk",
    "mfe": 0.21668711073291003,
-   "mae": 0.06431153475340223,
-   "mark": 341.56500244140625,
-   "unrealized": -17.22,
+   "mae": 0.1738105853490714,
+   "mark": 342.17999267578125,
+   "unrealized": 15.37,
    "legs_prev": []
   }
  ],
@@ -562,16 +562,16 @@
   }
  ],
  "n_opened": 12,
- "stopped_for_day": false,
- "long_value": 18102.95,
- "short_value": 77478.59,
+ "stopped_for_day": true,
+ "long_value": 18135.54,
+ "short_value": 78426.98,
  "charges": {
   "margin_interest": 0.0,
   "borrow_fee": 0.0,
   "nights": 0
  },
- "gross_end": 95581.53,
- "last_slot": 46,
+ "gross_end": 96562.52,
+ "last_slot": 52,
  "final": false,
  "picks": [
   [
@@ -680,8 +680,8 @@
  "picked_at": "09:36",
  "pick_note": "499 in the pool, 53 checked closely",
  "spy": {
-  "close": 692.9149780273438,
-  "equity": 94706.2
+  "close": 696.6500244140625,
+  "equity": 95214.16
  },
  "spy_start": 94402.43
 }
